@@ -850,6 +850,33 @@ function initSkillDialog() {
 
   closeBtn.addEventListener('click', () => closeTopLayer(dialog));
 
+  // Prevent wheel events over the dialog backdrop/header or past scroll bounds from moving the page underneath
+  dialog.addEventListener(
+    'wheel',
+    (e) => {
+      const scroller = e.target.closest('.full-md-pre, #dialog-body');
+      if (!scroller) {
+        e.preventDefault();
+        return;
+      }
+      const atTop = scroller.scrollTop <= 0 && e.deltaY < 0;
+      const atBottom =
+        scroller.scrollTop + scroller.clientHeight >= scroller.scrollHeight - 1 && e.deltaY > 0;
+      if (atTop || atBottom) {
+        const parentBody = scroller.id === 'dialog-body' ? null : document.getElementById('dialog-body');
+        if (parentBody) {
+          const pTop = parentBody.scrollTop <= 0 && e.deltaY < 0;
+          const pBottom =
+            parentBody.scrollTop + parentBody.clientHeight >= parentBody.scrollHeight - 1 &&
+            e.deltaY > 0;
+          if (!pTop && !pBottom) return;
+        }
+        e.preventDefault();
+      }
+    },
+    { passive: false }
+  );
+
   dialog.addEventListener('cancel', (e) => {
     e.preventDefault();
     closeTopLayer(dialog);

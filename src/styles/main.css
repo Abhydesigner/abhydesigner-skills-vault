@@ -884,8 +884,8 @@ code {
   margin-bottom: 36px;
 }
 
-.eyebrow-light {
-  color: rgba(250, 248, 242, 0.56);
+.shelf-section .eyebrow-light {
+  color: rgba(250, 248, 242, 0.72);
 }
 
 .shelf-title {
