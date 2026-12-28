@@ -1,0 +1,383 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Abhi Designer — Skills Vault &amp; 3D Prompt World</title>
+    <meta
+      name="description"
+      content="An interactive 3D diorama scroll-world and curated vault of 40 production-grade AI video, camera, VFX, ad, brand, and creator prompt skills from Abhi Designer."
+    />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230B0B0B'/%3E%3Cpath d='M18 46L30 16h6l12 30h-7l-2.6-7H27.6L25 46h-7zm11.6-12h6.8L33 24.4 29.6 34z' fill='%23B4F5CF'/%3E%3C/svg%3E"
+    />
+
+    <!-- Swiss Editorial Typography matching the HIGZ Brand Guide -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="/src/styles/main.css" />
+  </head>
+  <body>
+    <a href="#vault" class="skip-link visually-hidden">Skip to prompt skills vault</a>
+
+    <!-- Native scroll-driven progress hairline (fallback handled in JS) -->
+    <div id="scroll-progress" class="scroll-progress" aria-hidden="true"></div>
+
+    <!-- Minimal Floating Editorial Header -->
+    <header class="site-header" id="site-header">
+      <div class="header-inner">
+        <a href="#top" class="brand-lockup" aria-label="Abhi Designer Skills Vault home">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 32 16" width="28" height="14" fill="none">
+              <path d="M2 13L11.5 3h5L7 13H2zm11 0L22.5 3h5L18 13h-5z" fill="currentColor" />
+            </svg>
+          </span>
+          <span class="brand-name">Abhi Designer</span>
+          <span class="brand-sep" aria-hidden="true">/</span>
+          <span class="brand-sub">Skills Vault</span>
+        </a>
+
+        <nav class="primary-nav" aria-label="Primary navigation">
+          <a href="#world" class="nav-link" data-nav="world">3D World</a>
+          <a href="#vault" class="nav-link" data-nav="vault">Prompt Skills</a>
+          <a href="#guides" class="nav-link" data-nav="guides">PDF Guides</a>
+        </nav>
+
+        <div class="header-actions">
+          <a
+            href="https://github.com/Abhydesigner/abhydesigner.studio"
+            target="_blank"
+            rel="noreferrer"
+            class="header-pill"
+          >
+            Studio Site <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main id="top">
+      <!-- =================================================================
+           SECTION 1: HYBRID 3D DIORAMA SCROLL WORLD (Option B)
+           Continuous scroll-scrubbed camera dive across 7 chapters on
+           pixel-matched studio sweeps with WebGL parallax atmosphere.
+           ================================================================= -->
+      <section class="scroll-world" id="world" aria-label="Interactive 3D Scroll World">
+        <div class="world-sticky" id="world-sticky">
+          <!-- Subtle WebGL 3D floating depth layer (dust motes, lens prisms, camera orbit) -->
+          <canvas id="world-canvas" class="world-canvas" aria-hidden="true"></canvas>
+
+          <!-- Background color sweep layer smoothly interpolated on scroll -->
+          <div class="world-backdrop" id="world-backdrop" aria-hidden="true"></div>
+
+          <!-- Layered 3D diorama plates (injected dynamically from chapters) -->
+          <div class="world-stage" id="world-stage"></div>
+
+          <!-- Active chapter editorial typography overlay (left column) -->
+          <div class="world-overlay" id="world-overlay">
+            <div class="world-hud-top">
+              <span class="hud-index" id="hud-index">00 / 06</span>
+              <span class="hud-divider" aria-hidden="true"></span>
+              <span class="hud-label" id="hud-label">Abhi Designer · Add-On</span>
+            </div>
+
+            <div class="world-copy-stack" id="world-copy-stack">
+              <!-- Chapter 0 (H1) rendered immediately for LCP & SEO -->
+              <article class="chapter-copy is-active" data-chapter="0">
+                <p class="chapter-eyebrow">40 Production Skills · 4 PDF Guides</p>
+                <h1 class="chapter-title">
+                  Every prompt.<br />One living world.
+                </h1>
+                <p class="chapter-body">
+                  An interactive studio companion to abhydesigner.studio—housing AI camera moves,
+                  VFX workflows, ad briefs, brand systems, and copy-ready skills.
+                </p>
+                <div class="chapter-actions">
+                  <a href="#vault" class="btn btn-primary">Explore 40 Skills →</a>
+                  <button type="button" class="btn btn-ghost" id="btn-start-flight">
+                    Scroll to fly in ↓
+                  </button>
+                </div>
+              </article>
+            </div>
+
+            <div class="world-hud-bottom">
+              <div class="world-scroll-cue" id="world-scroll-cue" aria-hidden="true">
+                <span class="cue-line"></span>
+                <span>Scroll to travel</span>
+              </div>
+              <a href="#vault" class="skip-world-link">Jump straight to library ↓</a>
+            </div>
+          </div>
+
+          <!-- Stepped Chapter Jump Rail (Right Edge) -->
+          <nav class="chapter-rail" id="chapter-rail" aria-label="World chapters"></nav>
+        </div>
+      </section>
+
+      <!-- =================================================================
+           SECTION 2: EDITORIAL TRANSITION BAND / METRICS
+           ================================================================= -->
+      <section class="stats-band" aria-label="Vault overview">
+        <div class="container stats-grid">
+          <div class="stat-cell">
+            <span class="stat-num" id="stat-skills">40</span>
+            <span class="stat-label">Deduplicated Prompt Skills</span>
+          </div>
+          <div class="stat-cell">
+            <span class="stat-num">22</span>
+            <span class="stat-label">Master Kit Source Modules</span>
+          </div>
+          <div class="stat-cell">
+            <span class="stat-num">06</span>
+            <span class="stat-label">Interactive 3D Studio Worlds</span>
+          </div>
+          <div class="stat-cell">
+            <span class="stat-num">04</span>
+            <span class="stat-label">Downloadable PDF Playbooks</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- =================================================================
+           SECTION 3: FULL PROMPT SKILLS VAULT (MotionSites-inspired Library)
+           ================================================================= -->
+      <section class="vault-section" id="vault" aria-labelledby="vault-heading">
+        <div class="container">
+          <header class="section-head">
+            <div>
+              <p class="eyebrow">01 — The Library</p>
+              <h2 id="vault-heading" class="section-title">Prompt Skills Vault</h2>
+            </div>
+            <p class="section-lead">
+              Every workflow from your Higgsfield Master Kit—indexed, searchable, previewable, and
+              ready to copy or download as clean <code>SKILL.md</code> files.
+            </p>
+          </header>
+
+          <!-- Search + Filter + Sort Controls -->
+          <div class="vault-toolbar" role="search">
+            <div class="search-field">
+              <svg class="search-icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+                <circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2" />
+                <path d="M16.5 16.5L21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+              </svg>
+              <input
+                type="search"
+                id="vault-search"
+                placeholder="Search skills, models (Seedance, Blender, UGC, brandbook...)"
+                aria-label="Search prompt skills"
+                autocomplete="off"
+              />
+              <button
+                type="button"
+                id="clear-search"
+                class="search-clear"
+                aria-label="Clear search"
+                hidden
+              >
+                ×
+              </button>
+            </div>
+
+            <div class="toolbar-meta">
+              <label for="vault-sort" class="visually-hidden">Sort skills</label>
+              <select id="vault-sort" class="sort-select" aria-label="Sort skills">
+                <option value="curated">Sort: Curated</option>
+                <option value="alpha">Sort: A → Z</option>
+                <option value="depth">Sort: Most detailed</option>
+                <option value="refs">Sort: Most references</option>
+              </select>
+              <span class="result-count" id="result-count" role="status" aria-live="polite">
+                40 skills
+              </span>
+            </div>
+          </div>
+
+          <!-- Category Filter Chips -->
+          <div class="filter-chips" id="filter-chips" role="tablist" aria-label="Filter by category"></div>
+
+          <!-- Responsive Skill Cards Grid -->
+          <div class="skills-grid" id="skills-grid"></div>
+
+          <!-- Empty State -->
+          <div class="empty-state" id="empty-state" hidden>
+            <p class="empty-title">No matching prompt skills found.</p>
+            <p class="empty-body">Try clearing your search or switching back to all categories.</p>
+            <button type="button" class="btn btn-primary" id="reset-filters-btn">
+              Reset filters
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- =================================================================
+           SECTION 4: PDF GUIDES & BRANDBOOK SHELF
+           ================================================================= -->
+      <section class="guides-section" id="guides" aria-labelledby="guides-heading">
+        <div class="container">
+          <header class="section-head">
+            <div>
+              <p class="eyebrow">02 — Reference Books</p>
+              <h2 id="guides-heading" class="section-title">Playbooks &amp; PDF Guides</h2>
+            </div>
+            <p class="section-lead">
+              The complete brand guide, ad brief template, and production handbooks bundled inside
+              your Master Kit—ready to open or download directly.
+            </p>
+          </header>
+
+          <div class="guides-grid" id="guides-grid"></div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Editorial Footer -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-brand">
+          <p class="footer-title">Abhi Designer — Skills Vault</p>
+          <p class="footer-sub">
+            Companion add-on library built as a separate repository so your primary
+            <code>abhydesigner.studio</code> site stays untouched.
+          </p>
+        </div>
+        <div class="footer-links">
+          <a href="#world">3D Scroll World</a>
+          <a href="#vault">Prompt Skills</a>
+          <a href="#guides">PDF Guides</a>
+          <a
+            href="https://github.com/Abhydesigner/abhydesigner-skills-vault"
+            target="_blank"
+            rel="noreferrer"
+          >
+            GitHub Repo ↗
+          </a>
+        </div>
+      </div>
+      <div class="container footer-base">
+        <span>© 2026 Abhi Designer · Speed. Geometry. Contrast.</span>
+        <span>Built with Three.js · GSAP · Lenis · Higgsfield Master Kit</span>
+      </div>
+    </footer>
+
+    <!-- =================================================================
+         NATIVE LIGHT-DISMISS DIALOG: Prompt Skill Inspector Drawer
+         Uses closedby="any" + JS fallback & @starting-style animation.
+         ================================================================= -->
+    <dialog
+      id="skill-dialog"
+      class="skill-dialog"
+      closedby="any"
+      aria-labelledby="dialog-title"
+    >
+      <div class="dialog-shell">
+        <header class="dialog-header" id="dialog-header">
+          <div class="dialog-header-copy">
+            <span class="dialog-category" id="dialog-category">Category</span>
+            <h2 class="dialog-title" id="dialog-title">Skill Title</h2>
+            <p class="dialog-source" id="dialog-source">Source folder</p>
+          </div>
+          <button
+            type="button"
+            class="dialog-close"
+            id="dialog-close"
+            aria-label="Close skill preview"
+          >
+            <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+              <path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+            </svg>
+          </button>
+        </header>
+
+        <div class="dialog-media-strip" id="dialog-media-strip">
+          <img id="dialog-image" src="assets/diorama-cinema.webp" alt="" />
+          <div class="dialog-stats-row" id="dialog-stats-row"></div>
+        </div>
+
+        <div class="dialog-body">
+          <p class="dialog-summary" id="dialog-summary"></p>
+
+          <div class="dialog-tools-row" id="dialog-tools-row"></div>
+
+          <div class="dialog-actions-bar">
+            <span class="copy">
+              <button
+                type="button"
+                class="btn btn-primary copy-button"
+                command="--copy"
+                commandfor="dialog-full-content"
+                id="dialog-copy-full"
+              >
+                <span class="copy-label">Copy full SKILL.md</span>
+              </button>
+              <span class="tip" role="status"></span>
+            </span>
+
+            <a
+              id="dialog-download"
+              href="#"
+              download
+              class="btn btn-secondary"
+            >
+              Download .md ↓
+            </a>
+          </div>
+
+          <div class="dialog-outline" id="dialog-outline-wrap">
+            <h3 class="dialog-subhead">Inside this skill</h3>
+            <ul class="outline-list" id="dialog-outline"></ul>
+          </div>
+
+          <div class="dialog-prompt-block copyable" id="dialog-snippet-wrap">
+            <div class="code-head">
+              <span class="code-label">Featured prompt / template excerpt</span>
+              <span class="copy">
+                <button
+                  type="button"
+                  class="copy-button copy-mini"
+                  command="--copy"
+                  commandfor="dialog-prompt-code"
+                  aria-label="Copy prompt excerpt"
+                >
+                  <span class="icon-copy" aria-hidden="true">Copy</span>
+                </button>
+                <span class="tip" role="status"></span>
+              </span>
+            </div>
+            <pre tabindex="0"><code id="dialog-prompt-code"></code></pre>
+          </div>
+
+          <details class="dialog-full-details" id="dialog-full-details">
+            <summary>View complete SKILL.md source</summary>
+            <div class="code-head code-head-inline">
+              <span class="code-label" id="dialog-full-meta">Full markdown file</span>
+              <span class="copy">
+                <button
+                  type="button"
+                  class="copy-button copy-mini"
+                  command="--copy"
+                  commandfor="dialog-full-content"
+                  aria-label="Copy complete markdown source"
+                >
+                  <span class="icon-copy" aria-hidden="true">Copy all</span>
+                </button>
+                <span class="tip" role="status"></span>
+              </span>
+            </div>
+            <pre class="full-md-pre" tabindex="0"><code id="dialog-full-content">Loading full skill file…</code></pre>
+          </details>
+        </div>
+      </div>
+    </dialog>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

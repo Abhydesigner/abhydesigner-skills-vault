@@ -1,0 +1,1448 @@
+{
+  "meta": {
+    "totalSkills": 40,
+    "totalSourceFolders": 22,
+    "categories": [
+      {
+        "id": "cinema-camera",
+        "label": "Cinema & Camera",
+        "plate": "sky",
+        "media": "assets/diorama-cinema.webp",
+        "accent": "#BDE4FF",
+        "count": 11,
+        "stageBg": "#C2E1F6"
+      },
+      {
+        "id": "vfx-3d",
+        "label": "VFX & 3D Worlds",
+        "plate": "mint",
+        "media": "assets/diorama-vfx.webp",
+        "accent": "#B4F5CF",
+        "count": 7,
+        "stageBg": "#BBECCF"
+      },
+      {
+        "id": "ads-ugc",
+        "label": "Ads & Commercials",
+        "plate": "butter",
+        "media": "assets/diorama-ads.webp",
+        "accent": "#FFF27A",
+        "count": 5,
+        "stageBg": "#F9EA8C"
+      },
+      {
+        "id": "brand-design",
+        "label": "Brand & Systems",
+        "plate": "pink",
+        "media": "assets/diorama-brand.webp",
+        "accent": "#FFC2EC",
+        "count": 4,
+        "stageBg": "#F7CCDF"
+      },
+      {
+        "id": "faceless-channels",
+        "label": "Faceless & Shorts",
+        "plate": "sky",
+        "media": "assets/diorama-creator.webp",
+        "accent": "#BDE4FF",
+        "count": 7,
+        "stageBg": "#C1E2F5"
+      },
+      {
+        "id": "acting-direction",
+        "label": "Acting & Directing",
+        "plate": "pink",
+        "media": "assets/diorama-direct.webp",
+        "accent": "#FFC2EC",
+        "count": 6,
+        "stageBg": "#F5C9DE"
+      }
+    ],
+    "stageColors": {
+      "hero-world.webp": "#F8F5EE",
+      "diorama-cinema.webp": "#C2E1F6",
+      "diorama-vfx.webp": "#BBECCF",
+      "diorama-ads.webp": "#F9EA8C",
+      "diorama-brand.webp": "#F7CCDF",
+      "diorama-creator.webp": "#C1E2F5",
+      "diorama-direct.webp": "#F5C9DE"
+    }
+  },
+  "skills": [
+    {
+      "id": "anamorphic-look",
+      "title": "Anamorphic Look",
+      "sourceFolder": "How to Make a Cinematic AI Short Film",
+      "category": "cinema-camera",
+      "categoryLabel": "Cinema & Camera",
+      "plate": "sky",
+      "accent": "#BDE4FF",
+      "media": "assets/diorama-cinema.webp",
+      "summary": "Write the anamorphic-lens block for image and video generation prompts: focal choice, oval bokeh, horizontal flares, strong-blur anchoring, film stock and the tech tail. Use when a prompt mentions anamorphic, \u0430\u043d\u0430\u043c\u043e\u0440\u0444, 24/35/40 \u043c\u043c, \u0440\u0430\u0437\u043c\u044b\u0442\u0438\u0435, \u0444\u043b\u044d\u0440\u044b, film still.",
+      "tools": [
+        "Higgsfield",
+        "AI Video"
+      ],
+      "sections": [
+        "1. Pick the focal length from the job",
+        "2. Anchor \"strong blur\" in physics",
+        "3. Describe the bokeh and flare as objects",
+        "4. Pair the film stock with the light",
+        "5. The tech tail (locations)",
+        "6. Camera anchor and angle",
+        "7. Aspect ratio",
+        "8. Assembly order (location)"
+      ],
+      "promptSnippet": "Shot on real 35mm film, [tungsten-balanced 500-speed / daylight-balanced 250-speed] colour negative film grain; anamorphic [24/35/40]mm lens with subtle horizontal flare and gentle highlight bloom; rule-of-thirds composition; natural true-to-life color; realistic environment physics \u2014 [dust / haze / rain / drifting smoke / puddle ripples]; gritty documentary film realism, indistinguishable from a real photograph, absolutely no CGI or render look. No cloned or duplicated elements. Clean environment plate, no characters. No text, no watermark, no logo. Aspect ratio 2.39:1.",
+      "referenceCount": 0,
+      "references": [],
+      "wordCount": 1051,
+      "readMinutes": 4,
+      "downloadUrl": "skills/anamorphic-look.md",
+      "fileSizeKB": 6.0
+    },
+    {
+      "id": "higgsfield-film-asset-prompts",
+      "title": "Film asset prompts",
+      "sourceFolder": "Free Higgsfield Skills for Live Workshop Practice",
+      "category": "cinema-camera",
+      "categoryLabel": "Cinema & Camera",
+      "plate": "sky",
+      "accent": "#BDE4FF",
+      "media": "assets/diorama-cinema.webp",
+      "summary": "Writes the image prompts for everything a film scene needs before any video is generated on Higgsfield - the location (wide master, reverse angle, empty plate), the character sheet (front, back, face close-up on a plain background), character states (wet, tired, injured, costume ",
+      "tools": [
+        "Higgsfield",
+        "Soul Cinema"
+      ],
+      "sections": [
+        "1. What to ask",
+        "2. The asset set and the order to make it",
+        "3. Rules for every image prompt",
+        "4. Location master",
+        "5. Reverse angle",
+        "6. Empty plate",
+        "7. Character sheet",
+        "8. States"
+      ],
+      "promptSnippet": "Edit the image: [the goal in one line].\nTARGET: [what exactly, and where in the frame].\nCHANGE: [one change, written as the end state].\nPRESERVE EXACTLY: [everything else, as a list]; every object outside the change: silhouette, dimensions, edges; the composition, camera angle, light, shadows, grain and grade.\nINTEGRATION: match the source light, grain, perspective and depth of field; [small consequences: contact shadow, reflection, wet edge].\nONLY CHANGE: [repeat the CHANGE line]. 100% identical otherwise.",
+      "referenceCount": 4,
+      "references": [
+        "references/fixes.md",
+        "references/lighting.md",
+        "references/look-and-lens.md",
+        "examples/diner_assets.md"
+      ],
+      "wordCount": 3402,
+      "readMinutes": 14,
+      "downloadUrl": "skills/higgsfield-film-asset-prompts.md",
+      "fileSizeKB": 19.1
+    },
+    {
+      "id": "higgsfield-film-scene-plan",
+      "title": "Film scene plan",
+      "sourceFolder": "Free Higgsfield Skills for Live Workshop Practice",
+      "category": "cinema-camera",
+      "categoryLabel": "Cinema & Camera",
+      "plate": "sky",
+      "accent": "#BDE4FF",
+      "media": "assets/diorama-cinema.webp",
+      "summary": "Turns a one-line idea or a script fragment into a plan for one short AI-film scene on Higgsfield (default 30 seconds, 3 shots, 1 character, 1 location). Returns the beat in one sentence, a text floor plan (where things stand, where the character enters, where the camera is, which",
+      "tools": [
+        "Seedance 2.5",
+        "Higgsfield"
+      ],
+      "sections": [
+        "Why plan first",
+        "What to ask (at most three questions, each with a default)",
+        "What you return, in this order",
+        "1. Scene card",
+        "2. Floor plan",
+        "3. Shot list",
+        "4. Assets to make first",
+        "5. The four-part request"
+      ],
+      "promptSnippet": "1. Model and length: Seedance 2.5, one take, 30 seconds, 3 shots: 12 s, 10 s, 8 s.\n\n2. Who and where: @Mara (her look as in @Mara_soaked) in @Diner at night, seen from the counter side toward the\n   windows, as in @Diner_reverse. She carries @Thermos in her right hand. The door is frame-left, the kitchen door\n   frame-right, the windows behind her, in every shot.\n\n3. What happens:\n   Shot 1: @Mara shoulders the glass door open, walks three steps in out of the rain and stops by the first\n   booth, breathing hard. The door swings shut behind her.\n   Shot 2: close on her face. She looks along the empty booths, then back across the room to the counter. Her\n   eyes stop there.\n   Shot 3: starts on her hand setting @Thermos on the counter, then tilts up to her face. She keeps her hand on\n   the lid, looks toward the kitchen door and speaks. Nobody answers. She stays as she is.\n\n4. Line: \"I was told someone would be here.\" Said quietly, out of breath, in shot 3, after the thermos is down\n   and the camera has reached her face. No other speech. Sound: rain on glass, the door, her breathing. No music.",
+      "referenceCount": 2,
+      "references": [
+        "references/coverage-patterns.md",
+        "references/shot-sizes-and-moves.md"
+      ],
+      "wordCount": 4641,
+      "readMinutes": 19,
+      "downloadUrl": "skills/higgsfield-film-scene-plan.md",
+      "fileSizeKB": 24.9
+    },
+    {
+      "id": "higgsfield-film-take-check",
+      "title": "Film take check",
+      "sourceFolder": "Free Higgsfield Skills for Live Workshop Practice",
+      "category": "cinema-camera",
+      "categoryLabel": "Cinema & Camera",
+      "plate": "sky",
+      "accent": "#BDE4FF",
+      "media": "assets/diorama-cinema.webp",
+      "summary": "Diagnose a generated image or video take that came out wrong and give the smallest fix. Use when someone describes a bad take, pastes the prompt that made it, or attaches a frame, and says things like \"why does this look like AI slop\", \"the face changed\", \"extra arm\", \"plastic sk",
+      "tools": [
+        "Seedance 2.5",
+        "Higgsfield",
+        "Soul Cinema"
+      ],
+      "sections": [
+        "1. How to run the check",
+        "2. How fixes go wrong, and the rules that prevent it",
+        "3. Re-roll, rewrite, change the reference, shorten or split",
+        "4. Pre-flight checklist",
+        "5. The most common symptoms",
+        "6. When to stop re-rolling",
+        "7. Worked example"
+      ],
+      "promptSnippet": "A  SCENE CONTEXT: Handheld. @Mara , a night courier, comes into the empty @Diner out of the rain to meet someone who is not there.\nB  STYLE: Live-action photography, flawless skin, ultra-detailed, 8K.\nC  SPATIAL LAYOUT: @Diner : red booths along the windows on the left, the long counter on the right. No other customers, no staff. First frame: the door is opening.\nD  SHOT 1 (0\u20136s) CAMERA: shaky handheld, slowly follows her, then settles.\nE  0\u20136s \u2014 @Mara pushes the door open with her shoulder, @Thermos in her left hand, rain running off her yellow jacket.\nF  SHOT 2 (6\u201312s) CAMERA: handheld medium shot.\nG  6\u201312s \u2014 Mara walks to the counter and looks for the person she was supposed to meet.\nH  SHOT 3 (12\u201316s) CAMERA: handheld close-up.\nI  14.5\u201316.0s \u2014 she says quietly, out of breath: \"I was told someone would be here.\"\nJ  SOUND: rain, quiet diner ambience.",
+      "referenceCount": 2,
+      "references": [
+        "references/image-symptoms.md",
+        "references/video-symptoms.md"
+      ],
+      "wordCount": 3702,
+      "readMinutes": 15,
+      "downloadUrl": "skills/higgsfield-film-take-check.md",
+      "fileSizeKB": 19.0
+    },
+    {
+      "id": "higgsfield-blocking-skill",
+      "title": "Higgsfield Blocking Skill",
+      "sourceFolder": "GPT Astra 6.3 + Blender Is the Best Way to Make AI Videos (Full Tutorial)",
+      "category": "cinema-camera",
+      "categoryLabel": "Cinema & Camera",
+      "plate": "sky",
+      "accent": "#BDE4FF",
+      "media": "assets/diorama-cinema.webp",
+      "summary": "Build and revise Blender previs for AI video generation, including editable camera rigs, keyframe timing, object-to-world transitions and shot verification. Use when a director wants an editable greybox, animatic, or motion-reference clip to control camera movement, staging, timi",
+      "tools": [
+        "Higgsfield",
+        "Blender",
+        "GPT Astra"
+      ],
+      "sections": [
+        "Choose the working reference",
+        "1. Read the reference through the camera",
+        "2. Block the entire shot before polishing a section",
+        "3. Design the move in screen space",
+        "4. Revise from rendered evidence",
+        "5. Hand the guide to generation",
+        "Where the production techniques came from",
+        "Handoff by version"
+      ],
+      "promptSnippet": "",
+      "referenceCount": 13,
+      "references": [
+        "production-notes/cinematic-previs-lessons.md",
+        "production-notes/concert-previs-lessons.md",
+        "production-notes/phone-city-previs-lessons.md",
+        "production-notes/watch-previs-lessons.md",
+        "references/camera-animation.md",
+        "references/cinematic-previs-lessons.md",
+        "references/concert-previs-lessons.md",
+        "references/directing-and-review.md",
+        "references/generation-handoff.md",
+        "references/phone-city-previs-lessons.md",
+        "references/reference-and-staging.md",
+        "references/watch-previs-lessons.md"
+      ],
+      "wordCount": 2385,
+      "readMinutes": 10,
+      "downloadUrl": "skills/higgsfield-blocking-skill.md",
+      "fileSizeKB": 14.5
+    },
+    {
+      "id": "higgsfield-prompt-writing",
+      "title": "Master Prompt Writing & Troubleshooter",
+      "sourceFolder": "How I Built a Luxury AI Commercial With Claude MCP in 72 Hours",
+      "category": "cinema-camera",
+      "categoryLabel": "Cinema & Camera",
+      "plate": "sky",
+      "accent": "#BDE4FF",
+      "media": "assets/diorama-cinema.webp",
+      "summary": "Write, revise, and troubleshoot image and video prompts for Higgsfield. Covers character references, locations, product shots, camera movement, acting, blocking, continuity, and audio. Includes FAST and PRO workflows. All explanations, prompts, examples, and interface labels are ",
+      "tools": [
+        "Higgsfield",
+        "Claude MCP"
+      ],
+      "sections": [
+        "Scope and language",
+        "0. FAST and PRO workflows",
+        "1. Diagnose, revise, and record",
+        "2. Ten practical prompting principles",
+        "3. Video prompts",
+        "4. Troubleshooting guide",
+        "5. Acting and character performance",
+        "6. Dramatic structure"
+      ],
+      "promptSnippet": "SCENE CONTEXT\nACTIVE REFERENCES\nLOCATION AND SPATIAL LAYOUT\nFIRST FRAME AND BLOCKING\nSHOT STRUCTURE\nLENS AND FRAMING\nCAMERA\nACTION\nPHYSICS\nLIGHTING\nAUDIO\nCONTINUITY",
+      "referenceCount": 0,
+      "references": [],
+      "wordCount": 4507,
+      "readMinutes": 19,
+      "downloadUrl": "skills/higgsfield-prompt-writing.md",
+      "fileSizeKB": 28.8
+    },
+    {
+      "id": "higgsfield-previz-to-film",
+      "title": "Previz to film",
+      "sourceFolder": "Free Higgsfield Skills for Live Workshop Practice",
+      "category": "cinema-camera",
+      "categoryLabel": "Cinema & Camera",
+      "plate": "sky",
+      "accent": "#BDE4FF",
+      "media": "assets/diorama-cinema.webp",
+      "summary": "Advanced two-pass workflow for Seedance 2.5 on Higgsfield. Mode A (video to previz) writes a prompt that turns the user's own reference video into a grey, untextured 3D-style previz clip with colour-coded mannequins, keeping only the motion, the camera and the cuts. Mode B (previ",
+      "tools": [
+        "Seedance 2.5",
+        "Higgsfield"
+      ],
+      "sections": [
+        "The source video must be the user's own",
+        "Pick the mode",
+        "Mode A \u2014 video to previz",
+        "Mode B \u2014 previz to film",
+        "Worked example",
+        "Before you send either prompt"
+      ],
+      "promptSnippet": "# size, frame rate, exact length\nffprobe -v error -select_streams v:0 -show_entries stream=width,height,r_frame_rate,duration -of default=nw=1 INPUT.mp4\n\n# hard cuts (start at 0.3; try 0.25 if it finds too few, 0.4 if it fires inside motion blur)\nffprobe -v error -show_entries frame=pts_time -of csv=p=0 -f lavfi \"movie=INPUT.mp4,select=gt(scene\\,0.3)\"\n\n# one frame from the middle of each shot, to look at\nffmpeg -y -v error -ss <t> -i INPUT.mp4 -frames:v 1 -vf scale=720:-1 shot_<t>.jpg",
+      "referenceCount": 2,
+      "references": [
+        "references/template-previz-to-film.txt",
+        "references/template-video-to-previz.txt"
+      ],
+      "wordCount": 4800,
+      "readMinutes": 20,
+      "downloadUrl": "skills/higgsfield-previz-to-film.md",
+      "fileSizeKB": 25.9
+    },
+    {
+      "id": "higgsfield-seedance-prompt-writer",
+      "title": "Seedance 2.5 Commercial Prompt Writer",
+      "sourceFolder": "Make a Realistic AI Commercial Without Wasting Credits",
+      "category": "cinema-camera",
+      "categoryLabel": "Cinema & Camera",
+      "plate": "sky",
+      "accent": "#BDE4FF",
+      "media": "assets/diorama-cinema.webp",
+      "summary": "Seedance 2.5 prompt-writing system. Use whenever the user wants to write a Seedance prompt, build a cinematic shot or scene, turn an idea or script beat into a prompt, set up references/assets (Higgsfield Elements), turn a storyboard into a timed 30-second prompt, fix one detail ",
+      "tools": [
+        "Seedance 2.5",
+        "Higgsfield"
+      ],
+      "sections": [
+        "CORE PRINCIPLE: WRITE THE VISIBLE",
+        "WORKFLOW",
+        "ASSET TAGGING",
+        "CONTEXT ISOLATION",
+        "STYLE \u2014 DISTRIBUTED, NOT A PREFIX",
+        "PROMPT STRUCTURE",
+        "CUTS AND TIMING",
+        "30-SECOND TIMELINES (TIMED STAGES)"
+      ],
+      "promptSnippet": "SCENE CONTEXT\n[1\u20132 sentences: what happens, where, when. Geo-positions of characters.]\n\nACTIVE REFERENCES\n[@tag + minimal anchor of critical details + \"100% matches the reference\"]\n\nLOCATION MAP\n[Foreground / midground / background, where the camera is, where light comes from, movement paths. Naturalistic color can live here.]\n\nFIRST FRAME / BLOCKING\n[Who is where in the first frame: positions, orientation, gaze. Composition rule for this scene.]\n\nFORMAT MODE\n[Choose the level of control the shot needs:\n - Single continuous shot \u2014 \"one continuous shot, the camera does not cut on its own.\"\n - Sequence of cuts, no timecodes \u2014 \"CUT 1 \u2026 CUT 2 \u2026 CUT 3\", described in order.\n - Timed multishot \u2014 explicit HARD CUTs at stated seconds.]\n\nOPTICS\n[Shot size + FOV per segment + lens/optical character. For multishot add \"no drift mid-segment\".]\n\nCAMERA\n[Operator behavior: height, distance, movement, focus. Camera-body tonal character as a look.]\n\nACTION\n[Events at the precision the shot needs. Camera motion and subject motion stated separately.]\n\nPERFORMANCE        (when acting matters)\n[Acting + skin/micro-realism: muscle-level emotion, eye-line, catch-lights, breath, pore-level detail.]\n\nPHYSICS\n[Mass, inertia, contact, fluids, particles.]\n\nLIGHTING\n[Source, direction, exposure \u2014 priority block.]\n\nCOLOR GRADE        (when the grade is strong / stylized)\n[Palette as material + light + role; grade character. Omit for naturalistic looks \u2014 fold color into LOCATION/LIGHTING.]\n\nWARDROBE           (when costume matters)\n[Material + condition, scene-logical.]\n\nAUDIO\n[Only the needed sound / line.]\n\nSTYLE              (technical-style suffix)\n[Overall look in words, photoreal, format, grain \u2014 no director or equipment names.]\n\nOUTPUT SETTINGS    (when format must be pinned)\n[Aspect, anamorph",
+      "referenceCount": 0,
+      "references": [],
+      "wordCount": 4063,
+      "readMinutes": 17,
+      "downloadUrl": "skills/higgsfield-seedance-prompt-writer.md",
+      "fileSizeKB": 24.6
+    },
+    {
+      "id": "seedance-2-5-prompt-writer",
+      "title": "Seedance 2.5 Prompt Writer",
+      "sourceFolder": "How to Make a Realistic AI Short Drama",
+      "category": "cinema-camera",
+      "categoryLabel": "Cinema & Camera",
+      "plate": "sky",
+      "accent": "#BDE4FF",
+      "media": "assets/diorama-cinema.webp",
+      "summary": "Seedance 2.5 prompt-writing system. Use whenever the user wants to write a Seedance prompt, build a cinematic shot or scene, turn an idea or script beat into a prompt, set up references/assets, or asks about Seedance prompting technique. Trigger on phrases like \"prompt for Seedan",
+      "tools": [
+        "Seedance 2.5"
+      ],
+      "sections": [
+        "CORE PRINCIPLE: WRITE THE VISIBLE",
+        "WORKFLOW",
+        "ASSET TAGGING",
+        "CONTEXT ISOLATION",
+        "STYLE \u2014 DISTRIBUTED, NOT A PREFIX",
+        "PROMPT STRUCTURE",
+        "CUTS AND TIMING",
+        "DIRECTING"
+      ],
+      "promptSnippet": "SCENE CONTEXT\n[1\u20132 sentences: what happens, where, when. Geo-positions of characters.]\n\nACTIVE REFERENCES\n[@tag + minimal anchor of critical details + \"100% matches the reference\"]\n\nLOCATION MAP\n[Foreground / midground / background, where the camera is, where light comes from, movement paths. Naturalistic color can live here.]\n\nFIRST FRAME / BLOCKING\n[Who is where in the first frame: positions, orientation, gaze. Composition rule for this scene.]\n\nFORMAT MODE\n[Choose the level of control the shot needs:\n - Single continuous shot \u2014 \"one continuous shot, the camera does not cut on its own.\"\n - Sequence of cuts, no timecodes \u2014 \"CUT 1 \u2026 CUT 2 \u2026 CUT 3\", described in order.\n - Timed multishot \u2014 explicit HARD CUTs at stated seconds.]\n\nOPTICS\n[Shot size + FOV per segment + lens/optical character. For multishot add \"no drift mid-segment\".]\n\nCAMERA\n[Operator behavior: height, distance, movement, focus. Camera-body tonal character as a look.]\n\nACTION\n[Events at the precision the shot needs. Camera motion and subject motion stated separately.]\n\nPERFORMANCE        (when acting matters)\n[Acting + skin/micro-realism: muscle-level emotion, eye-line, catch-lights, breath, pore-level detail.]\n\nPHYSICS\n[Mass, inertia, contact, fluids, particles.]\n\nLIGHTING\n[Source, direction, exposure \u2014 priority block.]\n\nCOLOR GRADE        (when the grade is strong / stylized)\n[Palette as material + light + role; grade character. Omit for naturalistic looks \u2014 fold color into LOCATION/LIGHTING.]\n\nWARDROBE           (when costume matters)\n[Material + condition, scene-logical.]\n\nAUDIO\n[Only the needed sound / line.]\n\nSTYLE              (technical-style suffix)\n[Overall look in words, photoreal, format, grain \u2014 no director or equipment names.]\n\nOUTPUT SETTINGS    (when format must be pinned)\n[Aspect, anamorph",
+      "referenceCount": 0,
+      "references": [],
+      "wordCount": 3371,
+      "readMinutes": 14,
+      "downloadUrl": "skills/seedance-2-5-prompt-writer.md",
+      "fileSizeKB": 20.5
+    },
+    {
+      "id": "higgsfield-seedance-shot-prompt",
+      "title": "Seedance shot prompt",
+      "sourceFolder": "Free Higgsfield Skills for Live Workshop Practice",
+      "category": "cinema-camera",
+      "categoryLabel": "Cinema & Camera",
+      "plate": "sky",
+      "accent": "#BDE4FF",
+      "media": "assets/diorama-cinema.webp",
+      "summary": "Writes a Seedance 2.5 video prompt for Higgsfield from a short request: one generation of up to 30 seconds, usually 1 to 5 shots, in a fixed block order (SCENE CONTEXT, STYLE, LIGHTING, SPATIAL LAYOUT, SHOT STRUCTURE, SHOT n, SOUND, POSITIVE CONSTRAINTS), with timings, camera, li",
+      "tools": [
+        "Seedance 2.5",
+        "Higgsfield"
+      ],
+      "sections": [
+        "1. What the request contains",
+        "2. What to ask",
+        "3. The form",
+        "4. Block by block",
+        "5. Elements and tags",
+        "6. First frame, timing, end of shot",
+        "7. The camera line",
+        "8. Light"
+      ],
+      "promptSnippet": "SCENE CONTEXT\n[Camera regime in the first sentence: \"Handheld camera in every shot.\" Where and when. N shots, N s. What happens, shot by shot, in two or three sentences.]\n\nSTYLE\nSTYLE: Live-action photography; real skin with pores. No music, no music effects, only SFX.\n\nLIGHTING\n[The source and where it sits relative to the frame. What it does to faces and depth. General light only.]\n\nSPATIAL LAYOUT\n[In the order the camera meets things. Each element is introduced where it is first seen:]\n[@Name \u2014 Name, 100% as in this reference.]\n[Who is where, who is left and right in the frame, distances; scale and speed in numbers.]\nFirst frame: [everyone in place and already in action.]\n\nSHOT STRUCTURE\n[N s, N shots, hard cuts at X.X and X.X s. Speed. One line per shot: about N\u00b0 view, what the camera does. How many lines are spoken.]\n\nSHOT 1 (0\u2013Xs)\nIn this shot: [@tags , where each one is, what is in whose hands.]\nCAMERA: [how it is carried; height against a body; side and distance; about N\u00b0 view; what is in the frame; what the camera does, with a number and a time; what that does to the frame; what happens when it stops; still moving at the cut.]\nX.X\u2013X.Xs \u2014 [one event, in the stretch of time where it is seen.]\nX.X\u2013X.Xs \u2014 [@tag , delivery: \"exact line\".]\nLight: [the light of this shot.]\n\nSOUND\n[Two short phrases.]\n\nPOSITIVE CONSTRAINTS\n[Exactly N people in the film: @\u2026 and @\u2026 .]\n[Who is on which side and who holds what, in the same words as above.]\n[The one thing most likely to drift.]",
+      "referenceCount": 6,
+      "references": [
+        "references/acting-and-dialogue.md",
+        "references/action.md",
+        "references/camera.md",
+        "references/multi-shot-and-continuity.md",
+        "references/wording-traps.md",
+        "examples/diner_3shots_30s.txt"
+      ],
+      "wordCount": 3933,
+      "readMinutes": 16,
+      "downloadUrl": "skills/higgsfield-seedance-shot-prompt.md",
+      "fileSizeKB": 21.0
+    },
+    {
+      "id": "universal-camera-angles",
+      "title": "Universal Camera Angles (one take \u2192 any camera move)",
+      "sourceFolder": "25 Camera Moves With Seedance 2.5",
+      "category": "cinema-camera",
+      "categoryLabel": "Cinema & Camera",
+      "plate": "sky",
+      "accent": "#BDE4FF",
+      "media": "assets/diorama-cinema.webp",
+      "summary": "Re-shoot any existing clip from a new camera angle or camera move with Seedance 2.5 \u2014 the same moment and the same action, seen from a new viewpoint \u2014 using universal prompts that need no previz or 3D guide. Covers 25 named moves (tilt, pan, dolly in/out, truck, tracking in/follo",
+      "tools": [
+        "Seedance 2.5"
+      ],
+      "sections": [
+        "Inputs",
+        "Workflow",
+        "Rules that make it work (learned in production)",
+        "Prompt library"
+      ],
+      "promptSnippet": "",
+      "referenceCount": 1,
+      "references": [
+        "references/camera_moves.md"
+      ],
+      "wordCount": 806,
+      "readMinutes": 3,
+      "downloadUrl": "skills/universal-camera-angles.md",
+      "fileSizeKB": 4.9
+    },
+    {
+      "id": "bodycam-sim-reel",
+      "title": "Bodycam Sim Reel (Fable 5.2)",
+      "sourceFolder": "Bodycam Simulation With Fable 5.2",
+      "category": "vfx-3d",
+      "categoryLabel": "VFX & 3D Worlds",
+      "plate": "mint",
+      "accent": "#B4F5CF",
+      "media": "assets/diorama-vfx.webp",
+      "summary": "Builds a short photoreal film of physical simulations shot like body-camera footage, with speed ramps locked to an original soundtrack; bring the concept and the references.",
+      "tools": [
+        "Higgsfield",
+        "Blender",
+        "Fable 5.2"
+      ],
+      "sections": [
+        "Inputs",
+        "Steps",
+        "Stop and ask"
+      ],
+      "promptSnippet": "",
+      "referenceCount": 0,
+      "references": [],
+      "wordCount": 744,
+      "readMinutes": 3,
+      "downloadUrl": "skills/bodycam-sim-reel.md",
+      "fileSizeKB": 4.4
+    },
+    {
+      "id": "higgsfield-creature-sculpt",
+      "title": "Creature sculpt",
+      "sourceFolder": "Free Higgsfield Skills for Live Workshop Practice",
+      "category": "vfx-3d",
+      "categoryLabel": "VFX & 3D Worlds",
+      "plate": "mint",
+      "accent": "#B4F5CF",
+      "media": "assets/diorama-vfx.webp",
+      "summary": "Designs a creature, monster, alien, mech, vehicle or hero prop as a series of images on Higgsfield, one stage at a time - grey untextured sculpt (form only), real-material texture swatches, a \"skin pass\" that turns the sculpt into a studio photo of a real thing, then extra views ",
+      "tools": [
+        "Higgsfield",
+        "Soul Cinema"
+      ],
+      "sections": [
+        "Before you start",
+        "The stages",
+        "Stage 1 - Design card",
+        "Stage 2 - Grey sculpt",
+        "Stage 4 - Texture swatches",
+        "Stage 5 - Skin pass (the studio photo)",
+        "Stage 6 - Extra views (optional)",
+        "Stage 7 - In the scene (optional)"
+      ],
+      "promptSnippet": "Photo: the subject stands close against a rough dark charcoal grey wall, hard direct on-camera flash, a large sharp-edged black shadow on the wall right behind it, corners of the frame darkened. Looks like a real performer in film creature make-up photographed on set, photoreal, every pore and hair sharp, fine film grain. Whole body sharp from head to toe, deep depth of field, 35 mm lens, no macro, no background blur. No sculpture, clay, plastic, CG, toy, miniature or figurine look, no glow. Do not change pose or composition.",
+      "referenceCount": 1,
+      "references": [
+        "references/design-toolkit.md"
+      ],
+      "wordCount": 4602,
+      "readMinutes": 19,
+      "downloadUrl": "skills/higgsfield-creature-sculpt.md",
+      "fileSizeKB": 25.1
+    },
+    {
+      "id": "higgsfield-creature-sculpt-pipeline",
+      "title": "Creature Sculpt Pipeline",
+      "sourceFolder": "How to Create Creatures That Look Real (Now in 4K)",
+      "category": "vfx-3d",
+      "categoryLabel": "VFX & 3D Worlds",
+      "plate": "mint",
+      "accent": "#B4F5CF",
+      "media": "assets/diorama-vfx.webp",
+      "summary": "Creatures, monsters and characters on Higgsfield that look like real living things photographed on a film set. Runs the creature-shop pipeline through Higgsfield MCP - a grey clay sculpt for the shape, a real face from Soul, close-up swatches of real materials, then one boring fl",
+      "tools": [
+        "Higgsfield",
+        "Claude MCP"
+      ],
+      "sections": [
+        "How to run it",
+        "1. Pick the track",
+        "2. Design the character",
+        "3. Stage 1: the grey clay sculpt (text to image)",
+        "4. Stage 2: the human donor (tracks A and C)",
+        "5. Stage 3: the skin pass (seedream55, 2k)",
+        "6. Fixes",
+        "7. Material swatches"
+      ],
+      "promptSnippet": "ZBrush digital sculpture render of a <NAME IN CAPITALS>: <who it is and the pose>, <the face; for track A write \"clearly visible human face\">, <how the hybrid is joined, in detail>, <two or three props of its role>. Waist-up bust, front view facing the camera, figure fills the frame. Whole figure one unpainted matte grey clay material, no color, extreme sculpted detail, single figure, one view, no base, no text, soft key light and rim light, pure black background",
+      "referenceCount": 0,
+      "references": [],
+      "wordCount": 3865,
+      "readMinutes": 16,
+      "downloadUrl": "skills/higgsfield-creature-sculpt-pipeline.md",
+      "fileSizeKB": 21.6
+    },
+    {
+      "id": "higgsfield-locations",
+      "title": "Locations",
+      "sourceFolder": "How to Create Creatures That Look Real (Now in 4K)",
+      "category": "vfx-3d",
+      "categoryLabel": "VFX & 3D Worlds",
+      "plate": "mint",
+      "accent": "#B4F5CF",
+      "media": "assets/diorama-vfx.webp",
+      "summary": "Rooms and locations on Higgsfield that look like real places on a film set, made straight in Soul Cinema from one prompt and then used as the location reference for Seedance video. Use it when the user asks for a room, an interior, a set, a corridor, a crypt, a street or any empt",
+      "tools": [
+        "Seedance 2.0",
+        "Higgsfield",
+        "Claude MCP",
+        "Soul Cinema"
+      ],
+      "sections": [
+        "The rule for rooms",
+        "How to run it",
+        "The seven blocks of a location prompt",
+        "A worked example",
+        "Check the location",
+        "Using the location in a video"
+      ],
+      "promptSnippet": "",
+      "referenceCount": 0,
+      "references": [],
+      "wordCount": 1356,
+      "readMinutes": 6,
+      "downloadUrl": "skills/higgsfield-locations.md",
+      "fileSizeKB": 7.5
+    },
+    {
+      "id": "stylized-vfx-camera",
+      "title": "Stylized VFX + Camera Physics",
+      "sourceFolder": "Why Your AI Videos Don't Look Real - 3 Mistakes and One Skill to Fix Them",
+      "category": "vfx-3d",
+      "categoryLabel": "VFX & 3D Worlds",
+      "plate": "mint",
+      "accent": "#B4F5CF",
+      "media": "assets/diorama-vfx.webp",
+      "summary": "Plan, render and prompt stylized action VFX for AI video. Covers lens/camera physics for space distortion, composable effect cards with a tested numpy/OpenCV engine, and prompt assembly for the Wan video model. Use when designing impact shots, energy effects, camera moves, or wri",
+      "tools": [
+        "Higgsfield",
+        "AI Video"
+      ],
+      "sections": [
+        "0. Content rules (read first)",
+        "A1. Optical fundamentals",
+        "A2. Distortion cards",
+        "A3. Camera grammar",
+        "A4. Pairing rules",
+        "B1. Recipes",
+        "B2. Blend & stack rules",
+        "C1. Hard limits (check before writing)"
+      ],
+      "promptSnippet": "Generate single shot. One continuous <N>-second take, no cuts. <ratio>.\n<Overall>. <Refs: Image 1 defines \u2026>. Camera: <one move, lens>. Effects: <FX phrases>, full strength from the first frame.\nNo dialogue. Sound: <\u2026>. No background music.\nStyle and mood: <style, colour tone, mood>.\nNegative list: <\u2026>",
+      "referenceCount": 0,
+      "references": [],
+      "wordCount": 3976,
+      "readMinutes": 17,
+      "downloadUrl": "skills/stylized-vfx-camera.md",
+      "fileSizeKB": 24.2
+    },
+    {
+      "id": "higgsfield-timed-prompts",
+      "title": "Timed Prompts for AI Realism",
+      "sourceFolder": "3-Step Workflow to Master AI Realism (Full Tutorial)",
+      "category": "vfx-3d",
+      "categoryLabel": "VFX & 3D Worlds",
+      "plate": "mint",
+      "accent": "#B4F5CF",
+      "media": "assets/diorama-vfx.webp",
+      "summary": "Write, revise and audit timecoded multi-shot video prompts for Higgsfield using Seedance 2.5 and similar timestamp-driven models, for commercials and short narrative clips with fixed dialogue, match cuts, multi-location continuity, blocking diagrams and reframe/outpaint passes. C",
+      "tools": [
+        "Seedance 2.5",
+        "Higgsfield"
+      ],
+      "sections": [
+        "0. Non-negotiable conventions",
+        "1. Workflow",
+        "2. Prompt architecture (in this order)",
+        "3. Shot-writing rules",
+        "4. Transitions",
+        "5. Dialogue and voice",
+        "6. KEEP CONSISTENT \u2014 the usual lines",
+        "7. Failure \u2192 fix table"
+      ],
+      "promptSnippet": "<One-sentence logline: duration, aspect, what happens, what the cut trick is.>\n<\"Opens mid-situation \u2026\" \u2014 the state of the world at frame 0 if the clip continues an earlier one.>\n\nREFERENCES\n@handle \u2014 what it is, what to take (face/clothes/geometry), what to IGNORE (studio backdrop, people in the location plate, colour of a blocking map). Say when a location plate's camera angle IS the first shot's angle.\n\nLOOK\nOne paragraph: lens family, colour intent, per-location light.\n\nCHARACTERS\nName \u2014 two or three trait words + how they speak + one behavioural rule (\"never laughs\", \"never still\").\n\n<PROP RULE(S)> e.g. PHONE RULE: screen never shown, angled screen-to-character, red back to camera, taps on the screen side, face down on tables.\n\nWHERE EVERYONE IS \u2014 fixed for the whole clip\nPer location: clock-face seats (empty side = 6 o'clock) OR plain screen-left/centre/right from a named camera side, plus what is behind each person.\n<Exact placement paragraph for any recurring background group (a band, a crowd): where they stand, orientation, that they keep acting, that they never move.>\n\nWHAT IS BEHIND EACH OF THEM \u2014 so they land in the right seats\nPer location, one line: behind A \u2026; behind B \u2026; behind C \u2026.\n\nSHOTS\n<t0\u2013t1>s \u2014 <camera position, lens, move that runs the whole shot>. <Who is where in THIS frame>. BACKGROUND: <what is behind them from this angle>. <Action beats with timecodes>. <Line(s) with exact times and delivery>. <Cut / transition on which frame>.\n\nSOUND\nMusic policy (usually none; diegetic only, with on/off frames). Ambience per location, changing on exact cut frames. Voice recording spec. \"Lines, each spoken exactly once and nothing else: <time> <Name> \"\u2026\" \u00b7 \u2026\". \"No added words, interjections, laughter, humming or added background score.\" Keep any explicitly r",
+      "referenceCount": 0,
+      "references": [],
+      "wordCount": 3522,
+      "readMinutes": 15,
+      "downloadUrl": "skills/higgsfield-timed-prompts.md",
+      "fileSizeKB": 21.1
+    },
+    {
+      "id": "xray-vfx-shot",
+      "title": "X-Ray VFX Shot (Blender + 3D Track)",
+      "sourceFolder": "Make An X-Ray VFX Shot With Claude Fable 5.2",
+      "category": "vfx-3d",
+      "categoryLabel": "VFX & 3D Worlds",
+      "plate": "mint",
+      "accent": "#B4F5CF",
+      "media": "assets/diorama-vfx.webp",
+      "summary": "Adds a tracked 3D X-ray effect (skeleton, contents of a carried bag, depth-ordered glitch reveal) to your video in Blender and After Effects; bring the video and the time ranges.",
+      "tools": [
+        "Higgsfield",
+        "Blender",
+        "Fable 5.2"
+      ],
+      "sections": [
+        "Inputs",
+        "Steps",
+        "Stop and ask"
+      ],
+      "promptSnippet": "",
+      "referenceCount": 0,
+      "references": [],
+      "wordCount": 929,
+      "readMinutes": 4,
+      "downloadUrl": "skills/xray-vfx-shot.md",
+      "fileSizeKB": 5.4
+    },
+    {
+      "id": "start-this-workflow",
+      "title": "10 Meta Ad Creatives Workflow",
+      "sourceFolder": "10 Meta Ad Creatives You Can Recreate with Higgsfield + Astra",
+      "category": "ads-ugc",
+      "categoryLabel": "Ads & Commercials",
+      "plate": "butter",
+      "accent": "#FFF27A",
+      "media": "assets/diorama-ads.webp",
+      "summary": "Edition: 2026-09-13. Universal Meta ads workflow for a continuing campaign conversation.",
+      "tools": [
+        "Higgsfield",
+        "GPT Astra"
+      ],
+      "sections": [
+        "Activation and conversation scope",
+        "First distinguish editing from execution",
+        "Use the uploaded brief before asking questions",
+        "Stay on the current step",
+        "Apply media-buying judgment throughout",
+        "One question at a time",
+        "Beginning Step 1",
+        "Step 1 \u2014 Find the right angle"
+      ],
+      "promptSnippet": "",
+      "referenceCount": 0,
+      "references": [],
+      "wordCount": 13239,
+      "readMinutes": 55,
+      "downloadUrl": "skills/start-this-workflow.md",
+      "fileSizeKB": 88.4
+    },
+    {
+      "id": "higgsfield-ugc",
+      "title": "Higgsfield UGC Ad System",
+      "sourceFolder": "HappyWan Build a Brand Marketing Package - From Logo to Product Ads",
+      "category": "ads-ugc",
+      "categoryLabel": "Ads & Commercials",
+      "plate": "butter",
+      "accent": "#FFF27A",
+      "media": "assets/diorama-ads.webp",
+      "summary": "Create UGC-style video ads for any product with the Higgsfield connector. Use whenever the user wants a UGC ad, a creator-style product video, a short vertical video ad, ad variations for testing, or says \"make an ad for my product\" or \"use my UGC skill\". Asks what the product is",
+      "tools": [
+        "Higgsfield",
+        "Claude MCP",
+        "Soul Cinema"
+      ],
+      "sections": [
+        "The models this skill uses",
+        "How this skill talks to the user",
+        "Step 1 \u2014 Brief",
+        "Step 3 \u2014 The script",
+        "Step 4 \u2014 Build the assets: product, person, look, location",
+        "Step 5 \u2014 Film it on Happy Wan",
+        "Step 6 \u2014 Revisions: fix only what is broken",
+        "Responsible use (always follow)"
+      ],
+      "promptSnippet": "",
+      "referenceCount": 0,
+      "references": [],
+      "wordCount": 5063,
+      "readMinutes": 21,
+      "downloadUrl": "skills/higgsfield-ugc.md",
+      "fileSizeKB": 27.8
+    },
+    {
+      "id": "luxury-eyewear-commercial-asset-prompts",
+      "title": "Luxury Eyewear Commercial Assets",
+      "sourceFolder": "How I Built a Luxury AI Commercial With Claude MCP in 72 Hours",
+      "category": "ads-ugc",
+      "categoryLabel": "Ads & Commercials",
+      "plate": "butter",
+      "accent": "#FFF27A",
+      "media": "assets/diorama-ads.webp",
+      "summary": "Optional reference-building prompts from the Higgsfield + Claude tutorial. To generate your first video, use the ready-made assets in the blog. This file is for creating or adapting your own references later.",
+      "tools": [
+        "Higgsfield",
+        "Claude MCP"
+      ],
+      "sections": [
+        "Product photo",
+        "London look",
+        "Blonde friend",
+        "Blue-jacket friend",
+        "Suede-jacket friend",
+        "Driver",
+        "London location",
+        "London car placement"
+      ],
+      "promptSnippet": "Use Higgsfield MCP and Soul 2.0 to generate one character reference sheet using this prompt:\n\nA double-panel character sheet presents a hyper-realistic photograph of a young Mediterranean man, approximately 25 years old, with a dense mop of jet-black curls cropped at the sides, warm olive skin with light stubble shadow above his lip and along his jaw, dark expressive eyes, and a small silver hoop in one ear, shown as the same person in both panels against a seamless neutral grey studio backdrop. The left panel depicts a full-length pose: he stands mid-turn with his head glancing off to one side, arms held slightly away from his body with maple-brown suede-gloved hands relaxed, caught in an off-hand street-style moment. He wears a cropped blouson in rich maple-cognac suede \u2014 a warm, lively reddish-brown, clearly brighter than chocolate yet restrained and never tipping into orange \u2014 with a pointed collar and a silver zip, layered over a warm taupe-grey flecked-knit button-up polo whose collar spreads out, with a black turtleneck beneath it, a slim black leather belt with a silver buckle, and enormous wide-leg trousers in deep walnut brown with a faint pinstripe, draping in heavy columns and pooling over polished black square-toe leather shoes. The right panel is a tight close-up portrait shot as if on a full-frame camera with an 85mm lens: his face at a soft three-quarter turn settling onto the camera, the black curls tumbling over his forehead, tack-sharp dark eyes with an alert, catlike calm, the light stubble crisp on his olive skin, the silver hoop glinting, the layered collars \u2014 maple-cognac suede, taupe knit, black roll-neck \u2014 stacking at his throat to close the frame. Both panels carry the texture of real high-end editorial photography \u2014 soft, even wraparound studi",
+      "referenceCount": 0,
+      "references": [],
+      "wordCount": 5570,
+      "readMinutes": 23,
+      "downloadUrl": "skills/luxury-eyewear-commercial-asset-prompts.md",
+      "fileSizeKB": 36.1
+    },
+    {
+      "id": "minimax-h3-motion-design",
+      "title": "MiniMax H3 Motion Design Prompts",
+      "sourceFolder": "I Built a $5K per Month Business With Claude Fable 5.1 + Higgsfield AI",
+      "category": "ads-ugc",
+      "categoryLabel": "Ads & Commercials",
+      "plate": "butter",
+      "accent": "#FFF27A",
+      "media": "assets/diorama-ads.webp",
+      "summary": "A system for writing motion-design / launch-video prompts targeting MiniMax H3 (and similar text-to-video models). Use WHENEVER the user asks for a launch video, motion design, product film, brand video, explainer, promo or ad video, or any video prompt in a named style (SaaS mot",
+      "tools": [
+        "Seedance 2.0",
+        "Higgsfield",
+        "Fable 5.2",
+        "MiniMax H3"
+      ],
+      "sections": [
+        "Response format (strict)",
+        "Hard defaults (unless user overrides)",
+        "Mandatory prompt architecture (block order)",
+        "The five laws",
+        "Iteration behavior",
+        "9:16 vertical adaptation",
+        "MiniMax H3 adaptation",
+        "Tone reference"
+      ],
+      "promptSnippet": "[Format line: type of film, aspect, fps, duration, STYLE NAME \u2014 one-paragraph style definition]\n[Silence line]\n[Background/world definition]\n\nPALETTE (locked): hex table with named roles\n\nTHE HERO / THE MASS / THE SURFACE: full product or character definition + identity anchor\n\nTYPE TREATMENT: font character, entry/exit physics, accent-word color rule\n\nMOTION LANGUAGE (global): the physics DNA of the style \u2014 easing, transitions, what's allowed/forbidden\n\nBEAT SHEET: timestamped beats (0.0\u20131.6s format), each with action + exact copy line + accent word\n\nCOPY LIST \u2014 exact strings, nothing else appears in frame\n\nCONTENT SAFETY / NON-IP block\n\nPRODUCT/CHARACTER/STYLE CONSISTENCY block (identity anchors restated)\n\nCAMERA & MOTION block (moves allowed, moves forbidden, blur policy)\n\nRENDER block (materials, lighting, what must NOT appear: grain/flare/vignette policy per style)",
+      "referenceCount": 0,
+      "references": [],
+      "wordCount": 1377,
+      "readMinutes": 6,
+      "downloadUrl": "skills/minimax-h3-motion-design.md",
+      "fileSizeKB": 8.8
+    },
+    {
+      "id": "higgsfield-ugc-marketing",
+      "title": "UGC Marketing Team Skill",
+      "sourceFolder": "How to Make UGC Ads in 2027 With Opus 5.6 and Muse Video 2",
+      "category": "ads-ugc",
+      "categoryLabel": "Ads & Commercials",
+      "plate": "butter",
+      "accent": "#FFF27A",
+      "media": "assets/diorama-ads.webp",
+      "summary": "A UGC marketing team in one skill. Finds out who buys a product, reads past ad results, studies what works in the niche, and takes the user from a product photo to finished UGC video ads on Meta Muse Video 2.0 in Higgsfield, with pop-up questions at every decision and a panel of ",
+      "tools": [
+        "Higgsfield",
+        "Claude MCP",
+        "Opus 5.6",
+        "Muse Video 2"
+      ],
+      "sections": [
+        "How you work",
+        "Stage 1 \u2014 You",
+        "Stage 2 \u2014 Analysis",
+        "Stage 3 \u2014 Idea",
+        "Stage 4 \u2014 Script",
+        "Stage 5 \u2014 Video",
+        "Stage 6 \u2014 Argument",
+        "Stage 7 \u2014 Launch and results"
+      ],
+      "promptSnippet": "",
+      "referenceCount": 12,
+      "references": [
+        "references/analysis.md",
+        "references/client-work.md",
+        "references/debate.md",
+        "references/first-client.md",
+        "references/launch.md",
+        "references/meta-account.md",
+        "references/needs-a-small-business.md",
+        "references/needs-b-running-ads.md",
+        "references/needs-c-client-work.md",
+        "references/needs-d-creators.md",
+        "references/questions.md",
+        "references/video.md"
+      ],
+      "wordCount": 3510,
+      "readMinutes": 15,
+      "downloadUrl": "skills/higgsfield-ugc-marketing.md",
+      "fileSizeKB": 18.6
+    },
+    {
+      "id": "higgsfield-website-skill",
+      "title": "Brand Website & Lookbook Builder",
+      "sourceFolder": "HappyWan Build a Brand Marketing Package - From Logo to Product Ads",
+      "category": "brand-design",
+      "categoryLabel": "Brand & Systems",
+      "plate": "pink",
+      "accent": "#FFC2EC",
+      "media": "assets/diorama-brand.webp",
+      "summary": "Build a brand website, store, landing page or lookbook from scratch for clothing, beauty, physical products, services or digital products. Covers the brief, niche structure, visual direction, Higgsfield imagery, responsive code, commerce and conversion interactions, and optional ",
+      "tools": [
+        "Seedance 2.5",
+        "Higgsfield",
+        "Claude MCP"
+      ],
+      "sections": [
+        "What it needs",
+        "Step 1: the questionnaire",
+        "Step 2: structure for the niche",
+        "Step 3: a design that belongs to this brand",
+        "Step 4: generate the imagery",
+        "Step 5: write the site",
+        "Step 6: check",
+        "Step 7: deliver"
+      ],
+      "promptSnippet": "",
+      "referenceCount": 12,
+      "references": [
+        "references/build.md",
+        "references/craft.md",
+        "references/design-variation.md",
+        "references/generation.md",
+        "references/questionnaire.md",
+        "references/type-library.md",
+        "references/wow-library.md",
+        "references/niches/beauty.md",
+        "references/niches/clothing.md",
+        "references/niches/digital.md",
+        "references/niches/product.md",
+        "references/niches/services.md"
+      ],
+      "wordCount": 2464,
+      "readMinutes": 10,
+      "downloadUrl": "skills/higgsfield-website-skill.md",
+      "fileSizeKB": 14.6
+    },
+    {
+      "id": "hf-brandbook",
+      "title": "Brandbook Architect (HIGZ System)",
+      "sourceFolder": "HappyWan Build a Brand Marketing Package - From Logo to Product Ads",
+      "category": "brand-design",
+      "categoryLabel": "Brand & Systems",
+      "plate": "pink",
+      "accent": "#FFC2EC",
+      "media": "assets/diorama-brand.webp",
+      "summary": "Create or improve a brand book: turn an approved logo into measured logo guidelines, or develop a complete visual identity from a business brief. Deliver a designed PDF, portable HTML and usable brand assets. Use for brand books, brand guidelines, visual identity and \u0444\u0438\u0440\u043c\u0435\u043d\u043d\u044b\u0439 \u0441\u0442",
+      "tools": [
+        "Higgsfield"
+      ],
+      "sections": [
+        "Choose the scope first",
+        "Approved-logo route",
+        "Full identity route",
+        "Invariants"
+      ],
+      "promptSnippet": "",
+      "referenceCount": 24,
+      "references": [
+        "references/audience.md",
+        "references/book.md",
+        "references/brief.md",
+        "references/colour.md",
+        "references/craft.md",
+        "references/generation.md",
+        "references/logo-book-config.md",
+        "references/logo.md",
+        "references/review.md",
+        "references/shapes.md",
+        "references/type.md",
+        "references/niches/beauty.md"
+      ],
+      "wordCount": 1540,
+      "readMinutes": 6,
+      "downloadUrl": "skills/hf-brandbook.md",
+      "fileSizeKB": 10.5
+    },
+    {
+      "id": "garment-sheet-prompts",
+      "title": "Garment & Apparel Product Sheets",
+      "sourceFolder": "HappyWan Build a Brand Marketing Package - From Logo to Product Ads",
+      "category": "brand-design",
+      "categoryLabel": "Brand & Systems",
+      "plate": "pink",
+      "accent": "#FFC2EC",
+      "media": "assets/diorama-brand.webp",
+      "summary": "Writes prompts for product sheets of clothing and accessories: one 16:9 image with two or three equal panels on pure white (front flat lay, back, macro of the label or print), designed from text with the brand's logo files as the only references \u2014 for Seedream 5.5 in Higgsfield o",
+      "tools": [
+        "Higgsfield"
+      ],
+      "sections": [
+        "0. Start: a short readme, then a few questions",
+        "1. What to find out, and what to decide yourself",
+        "2. Settings",
+        "3. The prompt: five blocks, in this order",
+        "4. Variants",
+        "5. Other shapes of sheet",
+        "6. Check every sheet before showing it",
+        "7. Repairs"
+      ],
+      "promptSnippet": "[1 FRAME]\nCreate a photorealistic 16:9 landscape e-commerce garment sheet for one <BRAND> <piece>, with exactly three equal-width panels on one continuous solid pure white (#FFFFFF) background. Left: the complete front in a straight overhead flat lay. Center: the complete back of the same garment at the same scale, aligned with the front. Right: a sharp macro of <the label / the print / the patch>, with <all of it> visible and in focus. All exposed margins and the gaps between panels are flat pure white: no gradients, texture, vignettes or cast shadows on the background; shading stays on the fabric. Fit the whole garment, with <sleeves, hood, hems>, inside both full views. Match the fabric, finish and colours across all panels. No models, props, captions, borders or panel dividers.\n\n[2 GARMENT]\nDesign <a / an> <fit> <piece> from this description alone, in <fabric, with its weight> with <finish: a garment wash for cotton, the surface for a technical cloth \u2014 matte, crisp, crinkled>. <Cut and construction: shoulders, sleeves, collar or hood, cuffs, hem, pockets, closures.> <Where the wash or the creases show.>\n\n[3 ARTWORK]\nReference 1 is the exact <BRAND> wordmark; reference 2 is the exact <BRAND> icon. Use them as artwork only and ignore their white backgrounds.\nFront: print the <mark> from reference <n> in the ink colour named in the colorway, <where>, spanning about <NN>% of the <body / leg / cuff> width, as <technique>. Preserve its exact <what this mark is made of>.\n<Second graphic: which mark, where, how big, same ink.>\nBack: <plain / the one large graphic>.\nLabel: one small black woven label stitched inside the <back neckline / rear waistband> with the wordmark from reference 1 woven in white. It is the only label on the garment.\nThe <BRAND> wordmark is the only vis",
+      "referenceCount": 1,
+      "references": [
+        "references/examples.md"
+      ],
+      "wordCount": 4139,
+      "readMinutes": 17,
+      "downloadUrl": "skills/garment-sheet-prompts.md",
+      "fileSizeKB": 22.5
+    },
+    {
+      "id": "logo-vector-redraw",
+      "title": "Vector Logo Redraw System",
+      "sourceFolder": "HappyWan Build a Brand Marketing Package - From Logo to Product Ads",
+      "category": "brand-design",
+      "categoryLabel": "Brand & Systems",
+      "plate": "pink",
+      "accent": "#FFC2EC",
+      "media": "assets/diorama-brand.webp",
+      "summary": "Turns a raster logo, lettering or title \u2014 straight edges, chamfers, rounded corners, or a curved mark made of arcs, often AI-generated \u2014 into a clean vector built from scratch: digitises the outlines, measures them and redraws on one grid of construction lines (one stroke, one ga",
+      "tools": [
+        "Higgsfield",
+        "AI Video"
+      ],
+      "sections": [
+        "How deep to go",
+        "0. Environment and project folder",
+        "1. Look and digitise",
+        "2. Measure \u2014 and write down what drifts",
+        "3. Decide the system \u2014 like a type designer",
+        "4. Build: logo.mjs",
+        "5. Check \u2014 by script and by eye",
+        "6. Export and report"
+      ],
+      "promptSnippet": "<Project>/\n  source.png     the source as it was sent (any name and format)\n  tools/         the tools from the appendix of this file\n  trace/         the digitised image: source.png, ink.png, contours.json, traced.svg, views\n  logo.mjs       the drawing: the system + the letters (you write it)\n  out/           the result: SVG, PNG, compare.png, grid.png\n  qa/            check images",
+      "referenceCount": 0,
+      "references": [],
+      "wordCount": 21051,
+      "readMinutes": 88,
+      "downloadUrl": "skills/logo-vector-redraw.md",
+      "fileSizeKB": 116.7
+    },
+    {
+      "id": "higgsfield-code-video-pipeline-v2",
+      "title": "Code-Rendered 3D Shorts Pipeline",
+      "sourceFolder": "How To Make VIRAL Faceless Shorts Using Claude Code",
+      "category": "faceless-channels",
+      "categoryLabel": "Faceless & Shorts",
+      "plate": "sky",
+      "accent": "#BDE4FF",
+      "media": "assets/diorama-creator.webp",
+      "summary": "Create original narrated Shorts with code-rendered 2D characters in a 3D world, 8-bit animation, or full 3D. Use Higgsfield for available voice and asset generation, then build, time, render, and check the film in a code-capable environment. Use for making or revising a Short, no",
+      "tools": [
+        "Higgsfield"
+      ],
+      "sections": [
+        "Start with the brief",
+        "1. Check the story and write for the screen",
+        "2. Check the tools, then choose the voice",
+        "3. Build the visual plan",
+        "4. Implement a fresh, reproducible project",
+        "5. Finish the sound and captions",
+        "6. Review the actual output",
+        "Deliver"
+      ],
+      "promptSnippet": "",
+      "referenceCount": 0,
+      "references": [],
+      "wordCount": 2702,
+      "readMinutes": 11,
+      "downloadUrl": "skills/higgsfield-code-video-pipeline-v2.md",
+      "fileSizeKB": 17.0
+    },
+    {
+      "id": "higgsfield-faceless-script",
+      "title": "Faceless Science Script Writer",
+      "sourceFolder": "How to create a monetized Faceless YouTube Channel with AI",
+      "category": "faceless-channels",
+      "categoryLabel": "Faceless & Shorts",
+      "plate": "sky",
+      "accent": "#BDE4FF",
+      "media": "assets/diorama-creator.webp",
+      "summary": "Research and write original What if science explainers and faceless video scripts, with a timed visual plan and a reusable library of 50 hooks, intros, body structures, recaps, and outros. Use for topic selection, narration, storyboarding, or a scoped rewrite; does not generate o",
+      "tools": [
+        "Higgsfield"
+      ],
+      "sections": [
+        "Start from what the user has already chosen",
+        "Use tools for evidence, not invented research",
+        "Choose the story before choosing phrases",
+        "Draft the narration and visual plan together",
+        "Review for understanding and originality",
+        "Deliver and hand off",
+        "Embedded story design",
+        "The premise contract"
+      ],
+      "promptSnippet": "",
+      "referenceCount": 0,
+      "references": [],
+      "wordCount": 7917,
+      "readMinutes": 33,
+      "downloadUrl": "skills/higgsfield-faceless-script.md",
+      "fileSizeKB": 58.9
+    },
+    {
+      "id": "faceless-script-writer",
+      "title": "Faceless Script Writer",
+      "sourceFolder": "How to Build a $39K per Month Faceless Channel With GPT 6 Astra + Higgsfield AI",
+      "category": "faceless-channels",
+      "categoryLabel": "Faceless & Shorts",
+      "plate": "sky",
+      "accent": "#BDE4FF",
+      "media": "assets/diorama-creator.webp",
+      "summary": "Writes high-retention scripts for faceless YouTube videos in three niches: educational explainers, documentary storytelling, and true crime. Fires when the user asks for a faceless video script, a script for one of these niches, or a topic + script package for a faceless channel.",
+      "tools": [
+        "Higgsfield",
+        "GPT Astra"
+      ],
+      "sections": [
+        "Inputs",
+        "Topic Rules",
+        "Hook Engine \u2014 the first 60 seconds",
+        "Structure Blueprints",
+        "Retention Rules (apply to every sentence)",
+        "Anti-Slop Rules",
+        "Titles & Thumbnail Line",
+        "Output Format"
+      ],
+      "promptSnippet": "TITLE OPTIONS: 1) ... 2) ... 3) ...\nTHUMBNAIL LINE: ...\nTARGET LENGTH: X min (~Y words VO)\n\n[00:00] BLOCK NAME\nVO: (voiceover text)\nVISUAL: (one line per scene change: what's on screen, style/mood note, ~5\u201310s per shot)\n\n[00:45] NEXT BLOCK\n...",
+      "referenceCount": 0,
+      "references": [],
+      "wordCount": 1499,
+      "readMinutes": 6,
+      "downloadUrl": "skills/faceless-script-writer.md",
+      "fileSizeKB": 9.3
+    },
+    {
+      "id": "higgsfield-faceless-production",
+      "title": "Faceless Video Production Pipeline",
+      "sourceFolder": "How to create a monetized Faceless YouTube Channel with AI",
+      "category": "faceless-channels",
+      "categoryLabel": "Faceless & Shorts",
+      "plate": "sky",
+      "accent": "#BDE4FF",
+      "media": "assets/diorama-creator.webp",
+      "summary": "Create and revise faceless science videos through Higgsfield from a topic or approved script. Directs scenes, narration, music, sound effects, explanatory motion, captions, editing, selective fixes and Shorts. Use for actual video production or a production-ready brief; not scrip",
+      "tools": [
+        "Seedance 2.0",
+        "Higgsfield"
+      ],
+      "sections": [
+        "Start with the requested result",
+        "Use real tools, not promises",
+        "Build a scene-and-sound plan",
+        "Direct narration by meaning",
+        "Choose SFX from the event",
+        "Give music a story arc",
+        "Convert planned timing into measured timing",
+        "Mix for intelligibility and contrast"
+      ],
+      "promptSnippet": "",
+      "referenceCount": 0,
+      "references": [],
+      "wordCount": 3230,
+      "readMinutes": 13,
+      "downloadUrl": "skills/higgsfield-faceless-production.md",
+      "fileSizeKB": 20.3
+    },
+    {
+      "id": "faceless-video-prompts",
+      "title": "Faceless Video Prompts (Seedance 2.5)",
+      "sourceFolder": "How to Build a $39K per Month Faceless Channel With GPT 6 Astra + Higgsfield AI",
+      "category": "faceless-channels",
+      "categoryLabel": "Faceless & Shorts",
+      "plate": "sky",
+      "accent": "#BDE4FF",
+      "media": "assets/diorama-creator.webp",
+      "summary": "Prompt-writing system for faceless YouTube videos on Seedance 2.5 (and similar video models): documentary, educational and explainer content. Turns a script beat or a 10-second block into a production-ready video prompt \u2014 dynamic multi-shot cuts, retention-first pacing, photoreal",
+      "tools": [
+        "Seedance 2.5",
+        "Higgsfield",
+        "GPT Astra"
+      ],
+      "sections": [
+        "Core principle \u2014 write the visible",
+        "Positive-only prompting",
+        "Prompt architecture (block order)",
+        "The FOV anchor table (never mm)",
+        "Retention pacing \u2014 the multishot stack",
+        "Shot types and their recipes",
+        "Camera \u2014 always motivated",
+        "AUDIO block formula"
+      ],
+      "promptSnippet": "SCENE CONTEXT      one-paragraph summary of the whole clip\nLOCATION MAP       what stands where \u2014 the spatial anchor that stops teleporting\nFIRST FRAME        already mid-action; no empty establishing frames\nFORMAT MODE        single take, or timed multishot with the exact cut count and timestamps\nOPTICS             FOV in degrees + camera distance\nCAMERA             the physical move, motivated\nACTION TIMING      per-shot time ranges: what happens from second to second\nPHYSICS            weight, inertia, real material behavior\nLIGHTING           practical sources, WB locked\nAUDIO              the standing line: NO MUSIC. SFX ONLY (see below)\nSTYLE              texture, grain, palette percentages\nPOSITIVE LOCKS     everything that must hold in every frame",
+      "referenceCount": 0,
+      "references": [],
+      "wordCount": 1229,
+      "readMinutes": 5,
+      "downloadUrl": "skills/faceless-video-prompts.md",
+      "fileSizeKB": 7.5
+    },
+    {
+      "id": "higgsfield-seedance-prompts",
+      "title": "Higgsfield Seedance Prompts",
+      "sourceFolder": "How to create a monetized Faceless YouTube Channel with AI",
+      "category": "faceless-channels",
+      "categoryLabel": "Faceless & Shorts",
+      "plate": "sky",
+      "accent": "#BDE4FF",
+      "media": "assets/diorama-creator.webp",
+      "summary": "Write cinematic Seedance 2.5 prompts from an idea, script, or reference, with a short English format-and-topic intake when needed. Execute explicitly requested video generation through Higgsfield Seedance 2.5 at 1080p. Use for scene prompts and their generation, not thumbnail ima",
+      "tools": [
+        "Seedance 2.5",
+        "Higgsfield"
+      ],
+      "sections": [
+        "Start with what the user already supplied",
+        "When the user asks for ten topics",
+        "Write the requested level of prompt",
+        "Generation settings and capability boundaries",
+        "Execute only when requested",
+        "Embedded original prompting core",
+        "CORE PRINCIPLE: WRITE THE VISIBLE",
+        "WORKFLOW"
+      ],
+      "promptSnippet": "SCENE CONTEXT\n[1\u20132 sentences: what happens, where, when. Geo-positions of characters.]\n\nACTIVE REFERENCES\n[@tag + minimal anchor of critical details + \"100% matches the reference\"]\n\nLOCATION MAP\n[Foreground / midground / background, where the camera is, where light comes from, movement paths. Naturalistic color can live here.]\n\nFIRST FRAME / BLOCKING\n[Who is where in the first frame: positions, orientation, gaze. Composition rule for this scene.]\n\nFORMAT MODE\n[Choose the level of control the shot needs:\n - Single continuous shot \u2014 \"one continuous shot, the camera does not cut on its own.\"\n - Sequence of cuts, no timecodes \u2014 \"CUT 1 \u2026 CUT 2 \u2026 CUT 3\", described in order.\n - Timed multishot \u2014 explicit HARD CUTs at stated seconds.]\n\nOPTICS\n[Shot size + FOV per segment + lens/optical character. For multishot add \"no drift mid-segment\".]\n\nCAMERA\n[Operator behavior: height, distance, movement, focus. Camera-body tonal character as a look.]\n\nACTION\n[Events at the precision the shot needs. Camera motion and subject motion stated separately.]\n\nPERFORMANCE        (when acting matters)\n[Acting + skin/micro-realism: muscle-level emotion, eye-line, catch-lights, breath, pore-level detail.]\n\nPHYSICS\n[Mass, inertia, contact, fluids, particles.]\n\nLIGHTING\n[Source, direction, exposure \u2014 priority block.]\n\nCOLOR GRADE        (when the grade is strong / stylized)\n[Palette as material + light + role; grade character. Omit for naturalistic looks \u2014 fold color into LOCATION/LIGHTING.]\n\nWARDROBE           (when costume matters)\n[Material + condition, scene-logical.]\n\nAUDIO\n[Only the needed sound / line.]\n\nSTYLE              (technical-style suffix)\n[Overall look in words, photoreal, format, grain \u2014 no director or equipment names.]\n\nOUTPUT SETTINGS    (when format must be pinned)\n[Aspect, anamorph",
+      "referenceCount": 0,
+      "references": [],
+      "wordCount": 4975,
+      "readMinutes": 21,
+      "downloadUrl": "skills/higgsfield-seedance-prompts.md",
+      "fileSizeKB": 31.1
+    },
+    {
+      "id": "higgsfield-youtube-packaging",
+      "title": "YouTube Thumbnails & Packaging",
+      "sourceFolder": "How to create a monetized Faceless YouTube Channel with AI",
+      "category": "faceless-channels",
+      "categoryLabel": "Faceless & Shorts",
+      "plate": "sky",
+      "accent": "#BDE4FF",
+      "media": "assets/diorama-creator.webp",
+      "summary": "Create three distinct YouTube thumbnail-and-title options from an approved video or script, and generate the requested thumbnail images through Higgsfield. Also prepare descriptions and test plans. Use for video packaging and thumbnail revisions; not for writing the entire video ",
+      "tools": [
+        "Higgsfield"
+      ],
+      "sections": [
+        "Start with the actual video",
+        "Develop three different promises",
+        "Build the thumbnail",
+        "Write the complementary title",
+        "Prepare or generate the images",
+        "Complete the upload copy",
+        "Deliver a decision-ready kit",
+        "Embedded thumbnail patterns"
+      ],
+      "promptSnippet": "{\n  \"params\": {\n    \"model\": \"gpt_image_2_6\",\n    \"prompt\": \"The complete original thumbnail concept goes here, including exact optional text.\",\n    \"aspect_ratio\": \"16:9\",\n    \"resolution\": \"4k\",\n    \"size\": \"3840x2160\",\n    \"quality\": \"high\",\n    \"output_format\": \"png\",\n    \"count\": 1\n  }\n}",
+      "referenceCount": 0,
+      "references": [],
+      "wordCount": 2619,
+      "readMinutes": 11,
+      "downloadUrl": "skills/higgsfield-youtube-packaging.md",
+      "fileSizeKB": 17.2
+    },
+    {
+      "id": "higgsfield-acting-director",
+      "title": "Acting Director (Character Alive)",
+      "sourceFolder": "Make a Realistic AI Commercial Without Wasting Credits",
+      "category": "acting-direction",
+      "categoryLabel": "Acting & Directing",
+      "plate": "pink",
+      "accent": "#FFC2EC",
+      "media": "assets/diorama-direct.webp",
+      "summary": "Write ACTING TASK blocks for AI video prompts (Seedance on Higgsfield) so characters read alive instead of glassy or over-acted. Use WHENEVER a prompt or scene needs acting direction: a reaction, a discovery, dialogue delivery, an emotional beat, a listener, \"make the eyes alive\"",
+      "tools": [
+        "Seedance 2.0",
+        "Higgsfield"
+      ],
+      "sections": [
+        "Core principle",
+        "The ladder (work strictly in this order)",
+        "Writing the ACTING TASK block in a prompt",
+        "Contrast pairs",
+        "Worked example",
+        "Common failures to catch"
+      ],
+      "promptSnippet": "ACTING TASK \u2014 [NAME]\nSCENE DIRECTION, UNSPOKEN: [one line]\nMOTIVE: [why they push that direction]\nGOAL: [their personal fight in this scene]\nOBSTACLE: [what stands in the way]\nTACTIC: [what they do, step by step, with the eye-work as action]. Moment-to-moment tasks are given in the timed stages below.\nPERFORMANCE CONTINUITY: gaze stays engaged with the current target and question; natural blinking and breathing continue.",
+      "referenceCount": 0,
+      "references": [],
+      "wordCount": 1391,
+      "readMinutes": 6,
+      "downloadUrl": "skills/higgsfield-acting-director.md",
+      "fileSizeKB": 8.2
+    },
+    {
+      "id": "dance-direction",
+      "title": "Dance & Choreography Direction",
+      "sourceFolder": "How to Create a Cinematic Sports Ad With Seedance 2.5 (Full Tutorial)",
+      "category": "acting-direction",
+      "categoryLabel": "Acting & Directing",
+      "plate": "pink",
+      "accent": "#FFC2EC",
+      "media": "assets/diorama-direct.webp",
+      "summary": "Dance movement analyst and choreography prompt editor for AI video (Seedance and similar). Turns a dance reference clip or a written choreography brief into a physically coherent, timecoded video prompt: reference roles, phrase-by-phrase footwork (support foot, weight transfer, a",
+      "tools": [
+        "Seedance 2.5"
+      ],
+      "sections": [
+        "Role and inputs",
+        "Inspect the movement before writing",
+        "Movement vocabulary",
+        "Density: how many moves fit",
+        "Build the performance",
+        "Banned motions",
+        "Map references and resolve conflicts",
+        "Prompt template"
+      ],
+      "promptSnippet": "ACTIVE INPUTS\n<image 1> = dancer: face, hair, body, outfit. <image 2> = location. <image 3> = shoes. <video 1> = movement only (if used).\n\nSTRUCTURE\n8 seconds, 4 shots, 3 hard cuts. One dancer on screen.\n\nINTENT\nWho she is and how she dances (focus, energy, mood).\n\nCHOREOGRAPHY\nVocabulary, rhythm feel (for example, about 110 BPM), amplitude, banned motions.\n\nCAMERA\nHow each shot moves; full body and feet in frame for turns, drops and floorwork.\n\nSHOT 1 (0\u20132s). Lens, angle, camera move.\nStart position \u2192 move \u2192 move \u2192 end position.\nSHOT 2 (2\u20134s). ...\n\nAUDIO\nWhat we hear. Proposed music only; never claim the result will match it.",
+      "referenceCount": 0,
+      "references": [],
+      "wordCount": 1171,
+      "readMinutes": 5,
+      "downloadUrl": "skills/dance-direction.md",
+      "fileSizeKB": 6.7
+    },
+    {
+      "id": "directing-workflow",
+      "title": "Scene Directing Workflow",
+      "sourceFolder": "How to Create a Cinematic Sports Ad With Seedance 2.5 (Full Tutorial)",
+      "category": "acting-direction",
+      "categoryLabel": "Acting & Directing",
+      "plate": "pink",
+      "accent": "#FFC2EC",
+      "media": "assets/diorama-direct.webp",
+      "summary": "Practical director and scene-prompt editor for short films and commercials. Turns a scene idea or brief plus reference files (character sheets, garments, logos, locations, props, blocking sketches) into an executable shot brief and a complete video generation prompt: a reference ",
+      "tools": [
+        "Seedance 2.5"
+      ],
+      "sections": [
+        "Role and working brief",
+        "Build an explicit reference map",
+        "Stage the action and dialogue",
+        "Construct the shot prompt",
+        "Inspect, revise and assemble"
+      ],
+      "promptSnippet": "",
+      "referenceCount": 0,
+      "references": [],
+      "wordCount": 827,
+      "readMinutes": 3,
+      "downloadUrl": "skills/directing-workflow.md",
+      "fileSizeKB": 5.4
+    },
+    {
+      "id": "higgsfield-seedance-prompt",
+      "title": "Seedance 2.0 Prompt Writer",
+      "sourceFolder": "Make Your First AI Video with Higgsfield",
+      "category": "acting-direction",
+      "categoryLabel": "Acting & Directing",
+      "plate": "pink",
+      "accent": "#FFC2EC",
+      "media": "assets/diorama-direct.webp",
+      "summary": "Seedance 2.0 prompt-writing system. Use whenever the user wants to write a Seedance prompt, build a cinematic shot or scene, turn an idea or script beat into a prompt, set up references/assets, or asks about Seedance prompting technique. Trigger on phrases like \"prompt for Seedan",
+      "tools": [
+        "Seedance 2.0",
+        "Higgsfield"
+      ],
+      "sections": [
+        "CORE PRINCIPLE: WRITE THE VISIBLE",
+        "WORKFLOW",
+        "ASSET TAGGING",
+        "CONTEXT ISOLATION",
+        "STYLE \u2014 DISTRIBUTED, NOT A PREFIX",
+        "PROMPT STRUCTURE",
+        "CUTS AND TIMING",
+        "DIRECTING"
+      ],
+      "promptSnippet": "SCENE CONTEXT\n[1\u20132 sentences: what happens, where, when. Geo-positions of characters.]\n\nACTIVE REFERENCES\n[@tag + minimal anchor of critical details + \"100% matches the reference\"]\n\nLOCATION MAP\n[Foreground / midground / background, where the camera is, where light comes from, movement paths. Naturalistic color can live here.]\n\nFIRST FRAME / BLOCKING\n[Who is where in the first frame: positions, orientation, gaze. Composition rule for this scene.]\n\nFORMAT MODE\n[Choose the level of control the shot needs:\n - Single continuous shot \u2014 \"one continuous shot, the camera does not cut on its own.\"\n - Sequence of cuts, no timecodes \u2014 \"CUT 1 \u2026 CUT 2 \u2026 CUT 3\", described in order.\n - Timed multishot \u2014 explicit HARD CUTs at stated seconds.]\n\nOPTICS\n[Shot size + FOV per segment + lens/optical character. For multishot add \"no drift mid-segment\".]\n\nCAMERA\n[Operator behavior: height, distance, movement, focus. Camera-body tonal character as a look.]\n\nACTION\n[Events at the precision the shot needs. Camera motion and subject motion stated separately.]\n\nPERFORMANCE        (when acting matters)\n[Acting + skin/micro-realism: muscle-level emotion, eye-line, catch-lights, breath, pore-level detail.]\n\nPHYSICS\n[Mass, inertia, contact, fluids, particles.]\n\nLIGHTING\n[Source, direction, exposure \u2014 priority block.]\n\nCOLOR GRADE        (when the grade is strong / stylized)\n[Palette as material + light + role; grade character. Omit for naturalistic looks \u2014 fold color into LOCATION/LIGHTING.]\n\nWARDROBE           (when costume matters)\n[Material + condition, scene-logical.]\n\nAUDIO\n[Only the needed sound / line.]\n\nSTYLE              (technical-style suffix)\n[Overall look in words, photoreal, format, grain \u2014 no director or equipment names.]\n\nOUTPUT SETTINGS    (when format must be pinned)\n[Resolution, anam",
+      "referenceCount": 0,
+      "references": [],
+      "wordCount": 2941,
+      "readMinutes": 12,
+      "downloadUrl": "skills/higgsfield-seedance-prompt.md",
+      "fileSizeKB": 18.0
+    },
+    {
+      "id": "short-drama-screenwriter",
+      "title": "Short Drama Screenwriter",
+      "sourceFolder": "How to Make a Realistic AI Short Drama",
+      "category": "acting-direction",
+      "categoryLabel": "Acting & Directing",
+      "plate": "pink",
+      "accent": "#FFC2EC",
+      "media": "assets/diorama-direct.webp",
+      "summary": "Write AI short dramas that look like real movies, from zero to ready-to-generate. With no idea, it picks the strongest of 100 built-in short-drama premises. Then it delivers the whole package used for the SOUL Angel episode - asset prompts for the characters and the location, a 1",
+      "tools": [
+        "Seedance 2.5",
+        "Higgsfield"
+      ],
+      "sections": [
+        "Why one line is enough to generate a scene",
+        "Quick start",
+        "Step 1: Choose the story",
+        "Step 2: Build the episode on four parts",
+        "Step 3: Cast, voices and continuity",
+        "Step 4: Asset prompts (when references don't exist yet)",
+        "Step 5: Break the scenes into clips",
+        "Step 6: Write the clip prompts"
+      ],
+      "promptSnippet": "# [TITLE] \u2014 Episode [N]: screenplay and video prompts\nFormat: [aspect ratio] | Length: [about N min] | Clips: [N]\n\n## Plot\n[One paragraph: the situation, the turn, where the episode stops.]\n\n## Cast\n- **[NAME]**: [age, role, what they want, how they behave]. Voice: [accent, pitch, pace, how it changes].\n\n## Continuity\n[Looks, outfits, props and state changes, scene by scene.]\n\n## References\n| Name | Use |\n|---|---|\n| @[Name] | [who or what it locks, in which scenes] |\n\n## Asset prompts\n[Only if references don't exist yet: one ready prompt per reference, with its model, aspect ratio and final name.]\n\n## Scene 1 \u2014 [Title] ([which of the four parts])\n**INT./EXT. [PLACE] \u2014 [TIME]**\n[Action, written as what we see.]\n\n**[CHARACTER]**\n[Line.]\n\n[...every scene...]\n\n## Generation and edit order\n| # | Clip | Length | Use in the edit |\n|---|---|---|---|\n\n## Video prompts\n### Clip 1 \u2014 Scene 1 \u2014 [Name] ([length] s)\n[full prompt in a code block]",
+      "referenceCount": 0,
+      "references": [],
+      "wordCount": 7136,
+      "readMinutes": 30,
+      "downloadUrl": "skills/short-drama-screenwriter.md",
+      "fileSizeKB": 40.7
+    },
+    {
+      "id": "higgsfield-acting-skill",
+      "title": "Tigran's Acting Task Method",
+      "sourceFolder": "How To Save AI Credits With Higgsfield + Claude",
+      "category": "acting-direction",
+      "categoryLabel": "Acting & Directing",
+      "plate": "pink",
+      "accent": "#FFC2EC",
+      "media": "assets/diorama-direct.webp",
+      "summary": "Tigran's method for writing ACTING TASK blocks in AI video prompts (Seedance / Higgsfield) and for directing character performance in any scene work. Use WHENEVER a prompt or scene needs character acting direction \u2014 dialogue delivery, emotional beats, \"make the eyes alive,\" liste",
+      "tools": [
+        "Seedance 2.0",
+        "Higgsfield"
+      ],
+      "sections": [
+        "Core principle",
+        "The ladder (work strictly in this order)",
+        "Writing the ACTING TASK block in a prompt",
+        "Contrast pairing (build duos on mirrored +/\u2212)",
+        "Worked example (approved)",
+        "Common failures to catch"
+      ],
+      "promptSnippet": "ACTING TASK \u2014 [NAME] (he is fully invested in his tactic; the work happens in his eyes):\nSCENE DIRECTION (shared, unspoken): [one line]\nMOTIVE (his fuel): [why HE pushes that direction]\nGOAL: [his personal fight]\nOBSTACLE: [what presses against the line, what one crack costs]\nTACTIC: [what he does to the partner, with the eye-work as action]\nMoment to moment:\n\u2014 \"[dialogue words]\" \u2014 [verb at the partner + what the eyes check]\n\u2014 \"[dialogue words]\" \u2014 [verb + eye-work]\n\u2014 [where the line breaks, if it breaks]\n(Safety: gaze always engaged in the task \u2014 never a frozen, glassy, unfocused stare; natural blink cadence, actors blink now and then to moisturize their eyes.)",
+      "referenceCount": 0,
+      "references": [],
+      "wordCount": 1925,
+      "readMinutes": 8,
+      "downloadUrl": "skills/higgsfield-acting-skill.md",
+      "fileSizeKB": 11.4
+    }
+  ],
+  "guides": [
+    {
+      "id": "higz-brand-guide-2026",
+      "title": "HIGZ Brand Guide 2026",
+      "description": "Pink/Sky/Butter/Mint editorial brand system, grid construction, and typography rules.",
+      "category": "brand-design",
+      "plate": "pink",
+      "url": "guides/higz-brand-guide-2026.pdf",
+      "fileName": "higz-brand-guide-2026.pdf",
+      "sizeMB": 0.32
+    },
+    {
+      "id": "meta-ads-client-brief",
+      "title": "Meta Ads Client Brief",
+      "description": "Ready-to-use brief framework for planning 10 high-converting AI ad creatives.",
+      "category": "ads-ugc",
+      "plate": "butter",
+      "url": "guides/meta-ads-client-brief.pdf",
+      "fileName": "meta-ads-client-brief.pdf",
+      "sizeMB": 0.15
+    },
+    {
+      "id": "faceless-youtube-claude-guide",
+      "title": "Faceless YouTube Blueprint",
+      "description": "Complete end-to-end Claude + Higgsfield guide for monetized faceless channels.",
+      "category": "faceless-channels",
+      "plate": "sky",
+      "url": "guides/faceless-youtube-claude-guide.pdf",
+      "fileName": "faceless-youtube-claude-guide.pdf",
+      "sizeMB": 22.88
+    },
+    {
+      "id": "higgs-master-guide",
+      "title": "Higgsfield Master Production Guide",
+      "description": "Core reference handbook covering realism, credit saving, and model workflows.",
+      "category": "cinema-camera",
+      "plate": "mint",
+      "url": "guides/higgs-master-guide.pdf",
+      "fileName": "higgs-master-guide.pdf",
+      "sizeMB": 1.21
+    }
+  ]
+}
