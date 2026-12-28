@@ -77,7 +77,7 @@
       "categoryLabel": "Cinema & Camera",
       "plate": "sky",
       "accent": "#BDE4FF",
-      "media": "assets/diorama-cinema.webp",
+      "media": "assets/skills/anamorphic-look.webp",
       "summary": "Write the anamorphic-lens block for image and video generation prompts: focal choice, oval bokeh, horizontal flares, strong-blur anchoring, film stock and the tech tail. Use when a prompt mentions anamorphic, \u0430\u043d\u0430\u043c\u043e\u0440\u0444, 24/35/40 \u043c\u043c, \u0440\u0430\u0437\u043c\u044b\u0442\u0438\u0435, \u0444\u043b\u044d\u0440\u044b, film still.",
       "tools": [
         "Higgsfield",
@@ -109,7 +109,7 @@
       "categoryLabel": "Cinema & Camera",
       "plate": "sky",
       "accent": "#BDE4FF",
-      "media": "assets/diorama-cinema.webp",
+      "media": "assets/skills/higgsfield-film-asset-prompts.webp",
       "summary": "Writes the image prompts for everything a film scene needs before any video is generated on Higgsfield - the location (wide master, reverse angle, empty plate), the character sheet (front, back, face close-up on a plain background), character states (wet, tired, injured, costume ",
       "tools": [
         "Higgsfield",
@@ -146,7 +146,7 @@
       "categoryLabel": "Cinema & Camera",
       "plate": "sky",
       "accent": "#BDE4FF",
-      "media": "assets/diorama-cinema.webp",
+      "media": "assets/skills/higgsfield-film-scene-plan.webp",
       "summary": "Turns a one-line idea or a script fragment into a plan for one short AI-film scene on Higgsfield (default 30 seconds, 3 shots, 1 character, 1 location). Returns the beat in one sentence, a text floor plan (where things stand, where the character enters, where the camera is, which",
       "tools": [
         "Seedance 2.5",
@@ -181,7 +181,7 @@
       "categoryLabel": "Cinema & Camera",
       "plate": "sky",
       "accent": "#BDE4FF",
-      "media": "assets/diorama-cinema.webp",
+      "media": "assets/skills/higgsfield-film-take-check.webp",
       "summary": "Diagnose a generated image or video take that came out wrong and give the smallest fix. Use when someone describes a bad take, pastes the prompt that made it, or attaches a frame, and says things like \"why does this look like AI slop\", \"the face changed\", \"extra arm\", \"plastic sk",
       "tools": [
         "Seedance 2.5",
@@ -216,7 +216,7 @@
       "categoryLabel": "Cinema & Camera",
       "plate": "sky",
       "accent": "#BDE4FF",
-      "media": "assets/diorama-cinema.webp",
+      "media": "assets/skills/higgsfield-blocking-skill.webp",
       "summary": "Build and revise Blender previs for AI video generation, including editable camera rigs, keyframe timing, object-to-world transitions and shot verification. Use when a director wants an editable greybox, animatic, or motion-reference clip to control camera movement, staging, timi",
       "tools": [
         "Higgsfield",
@@ -262,7 +262,7 @@
       "categoryLabel": "Cinema & Camera",
       "plate": "sky",
       "accent": "#BDE4FF",
-      "media": "assets/diorama-cinema.webp",
+      "media": "assets/skills/higgsfield-prompt-writing.webp",
       "summary": "Write, revise, and troubleshoot image and video prompts for Higgsfield. Covers character references, locations, product shots, camera movement, acting, blocking, continuity, and audio. Includes FAST and PRO workflows. All explanations, prompts, examples, and interface labels are ",
       "tools": [
         "Higgsfield",
@@ -294,7 +294,7 @@
       "categoryLabel": "Cinema & Camera",
       "plate": "sky",
       "accent": "#BDE4FF",
-      "media": "assets/diorama-cinema.webp",
+      "media": "assets/skills/higgsfield-previz-to-film.webp",
       "summary": "Advanced two-pass workflow for Seedance 2.5 on Higgsfield. Mode A (video to previz) writes a prompt that turns the user's own reference video into a grey, untextured 3D-style previz clip with colour-coded mannequins, keeping only the motion, the camera and the cuts. Mode B (previ",
       "tools": [
         "Seedance 2.5",
@@ -327,7 +327,7 @@
       "categoryLabel": "Cinema & Camera",
       "plate": "sky",
       "accent": "#BDE4FF",
-      "media": "assets/diorama-cinema.webp",
+      "media": "assets/skills/higgsfield-seedance-prompt-writer.webp",
       "summary": "Seedance 2.5 prompt-writing system. Use whenever the user wants to write a Seedance prompt, build a cinematic shot or scene, turn an idea or script beat into a prompt, set up references/assets (Higgsfield Elements), turn a storyboard into a timed 30-second prompt, fix one detail ",
       "tools": [
         "Seedance 2.5",
@@ -359,7 +359,7 @@
       "categoryLabel": "Cinema & Camera",
       "plate": "sky",
       "accent": "#BDE4FF",
-      "media": "assets/diorama-cinema.webp",
+      "media": "assets/skills/seedance-2-5-prompt-writer.webp",
       "summary": "Seedance 2.5 prompt-writing system. Use whenever the user wants to write a Seedance prompt, build a cinematic shot or scene, turn an idea or script beat into a prompt, set up references/assets, or asks about Seedance prompting technique. Trigger on phrases like \"prompt for Seedan",
       "tools": [
         "Seedance 2.5"
@@ -390,7 +390,7 @@
       "categoryLabel": "Cinema & Camera",
       "plate": "sky",
       "accent": "#BDE4FF",
-      "media": "assets/diorama-cinema.webp",
+      "media": "assets/skills/higgsfield-seedance-shot-prompt.webp",
       "summary": "Writes a Seedance 2.5 video prompt for Higgsfield from a short request: one generation of up to 30 seconds, usually 1 to 5 shots, in a fixed block order (SCENE CONTEXT, STYLE, LIGHTING, SPATIAL LAYOUT, SHOT STRUCTURE, SHOT n, SOUND, POSITIVE CONSTRAINTS), with timings, camera, li",
       "tools": [
         "Seedance 2.5",
@@ -429,7 +429,7 @@
       "categoryLabel": "Cinema & Camera",
       "plate": "sky",
       "accent": "#BDE4FF",
-      "media": "assets/diorama-cinema.webp",
+      "media": "assets/skills/universal-camera-angles.webp",
       "summary": "Re-shoot any existing clip from a new camera angle or camera move with Seedance 2.5 \u2014 the same moment and the same action, seen from a new viewpoint \u2014 using universal prompts that need no previz or 3D guide. Covers 25 named moves (tilt, pan, dolly in/out, truck, tracking in/follo",
       "tools": [
         "Seedance 2.5"
@@ -458,7 +458,7 @@
       "categoryLabel": "VFX & 3D Worlds",
       "plate": "mint",
       "accent": "#B4F5CF",
-      "media": "assets/diorama-vfx.webp",
+      "media": "assets/skills/bodycam-sim-reel.webp",
       "summary": "Builds a short photoreal film of physical simulations shot like body-camera footage, with speed ramps locked to an original soundtrack; bring the concept and the references.",
       "tools": [
         "Higgsfield",
@@ -486,7 +486,7 @@
       "categoryLabel": "VFX & 3D Worlds",
       "plate": "mint",
       "accent": "#B4F5CF",
-      "media": "assets/diorama-vfx.webp",
+      "media": "assets/skills/higgsfield-creature-sculpt.webp",
       "summary": "Designs a creature, monster, alien, mech, vehicle or hero prop as a series of images on Higgsfield, one stage at a time - grey untextured sculpt (form only), real-material texture swatches, a \"skin pass\" that turns the sculpt into a studio photo of a real thing, then extra views ",
       "tools": [
         "Higgsfield",
@@ -520,7 +520,7 @@
       "categoryLabel": "VFX & 3D Worlds",
       "plate": "mint",
       "accent": "#B4F5CF",
-      "media": "assets/diorama-vfx.webp",
+      "media": "assets/skills/higgsfield-creature-sculpt-pipeline.webp",
       "summary": "Creatures, monsters and characters on Higgsfield that look like real living things photographed on a film set. Runs the creature-shop pipeline through Higgsfield MCP - a grey clay sculpt for the shape, a real face from Soul, close-up swatches of real materials, then one boring fl",
       "tools": [
         "Higgsfield",
@@ -552,7 +552,7 @@
       "categoryLabel": "VFX & 3D Worlds",
       "plate": "mint",
       "accent": "#B4F5CF",
-      "media": "assets/diorama-vfx.webp",
+      "media": "assets/skills/higgsfield-locations.webp",
       "summary": "Rooms and locations on Higgsfield that look like real places on a film set, made straight in Soul Cinema from one prompt and then used as the location reference for Seedance video. Use it when the user asks for a room, an interior, a set, a corridor, a crypt, a street or any empt",
       "tools": [
         "Seedance 2.0",
@@ -584,7 +584,7 @@
       "categoryLabel": "VFX & 3D Worlds",
       "plate": "mint",
       "accent": "#B4F5CF",
-      "media": "assets/diorama-vfx.webp",
+      "media": "assets/skills/stylized-vfx-camera.webp",
       "summary": "Plan, render and prompt stylized action VFX for AI video. Covers lens/camera physics for space distortion, composable effect cards with a tested numpy/OpenCV engine, and prompt assembly for the Wan video model. Use when designing impact shots, energy effects, camera moves, or wri",
       "tools": [
         "Higgsfield",
@@ -616,7 +616,7 @@
       "categoryLabel": "VFX & 3D Worlds",
       "plate": "mint",
       "accent": "#B4F5CF",
-      "media": "assets/diorama-vfx.webp",
+      "media": "assets/skills/higgsfield-timed-prompts.webp",
       "summary": "Write, revise and audit timecoded multi-shot video prompts for Higgsfield using Seedance 2.5 and similar timestamp-driven models, for commercials and short narrative clips with fixed dialogue, match cuts, multi-location continuity, blocking diagrams and reframe/outpaint passes. C",
       "tools": [
         "Seedance 2.5",
@@ -648,7 +648,7 @@
       "categoryLabel": "VFX & 3D Worlds",
       "plate": "mint",
       "accent": "#B4F5CF",
-      "media": "assets/diorama-vfx.webp",
+      "media": "assets/skills/xray-vfx-shot.webp",
       "summary": "Adds a tracked 3D X-ray effect (skeleton, contents of a carried bag, depth-ordered glitch reveal) to your video in Blender and After Effects; bring the video and the time ranges.",
       "tools": [
         "Higgsfield",
@@ -676,7 +676,7 @@
       "categoryLabel": "Ads & Commercials",
       "plate": "butter",
       "accent": "#FFF27A",
-      "media": "assets/diorama-ads.webp",
+      "media": "assets/skills/start-this-workflow.webp",
       "summary": "Edition: 2026-09-13. Universal Meta ads workflow for a continuing campaign conversation.",
       "tools": [
         "Higgsfield",
@@ -708,7 +708,7 @@
       "categoryLabel": "Ads & Commercials",
       "plate": "butter",
       "accent": "#FFF27A",
-      "media": "assets/diorama-ads.webp",
+      "media": "assets/skills/higgsfield-ugc.webp",
       "summary": "Create UGC-style video ads for any product with the Higgsfield connector. Use whenever the user wants a UGC ad, a creator-style product video, a short vertical video ad, ad variations for testing, or says \"make an ad for my product\" or \"use my UGC skill\". Asks what the product is",
       "tools": [
         "Higgsfield",
@@ -741,7 +741,7 @@
       "categoryLabel": "Ads & Commercials",
       "plate": "butter",
       "accent": "#FFF27A",
-      "media": "assets/diorama-ads.webp",
+      "media": "assets/skills/luxury-eyewear-commercial-asset-prompts.webp",
       "summary": "Optional reference-building prompts from the Higgsfield + Claude tutorial. To generate your first video, use the ready-made assets in the blog. This file is for creating or adapting your own references later.",
       "tools": [
         "Higgsfield",
@@ -773,7 +773,7 @@
       "categoryLabel": "Ads & Commercials",
       "plate": "butter",
       "accent": "#FFF27A",
-      "media": "assets/diorama-ads.webp",
+      "media": "assets/skills/minimax-h3-motion-design.webp",
       "summary": "A system for writing motion-design / launch-video prompts targeting MiniMax H3 (and similar text-to-video models). Use WHENEVER the user asks for a launch video, motion design, product film, brand video, explainer, promo or ad video, or any video prompt in a named style (SaaS mot",
       "tools": [
         "Seedance 2.0",
@@ -807,7 +807,7 @@
       "categoryLabel": "Ads & Commercials",
       "plate": "butter",
       "accent": "#FFF27A",
-      "media": "assets/diorama-ads.webp",
+      "media": "assets/skills/higgsfield-ugc-marketing.webp",
       "summary": "A UGC marketing team in one skill. Finds out who buys a product, reads past ad results, studies what works in the niche, and takes the user from a product photo to finished UGC video ads on Meta Muse Video 2.0 in Higgsfield, with pop-up questions at every decision and a panel of ",
       "tools": [
         "Higgsfield",
@@ -854,7 +854,7 @@
       "categoryLabel": "Brand & Systems",
       "plate": "pink",
       "accent": "#FFC2EC",
-      "media": "assets/diorama-brand.webp",
+      "media": "assets/skills/higgsfield-website-skill.webp",
       "summary": "Build a brand website, store, landing page or lookbook from scratch for clothing, beauty, physical products, services or digital products. Covers the brief, niche structure, visual direction, Higgsfield imagery, responsive code, commerce and conversion interactions, and optional ",
       "tools": [
         "Seedance 2.5",
@@ -900,7 +900,7 @@
       "categoryLabel": "Brand & Systems",
       "plate": "pink",
       "accent": "#FFC2EC",
-      "media": "assets/diorama-brand.webp",
+      "media": "assets/skills/hf-brandbook.webp",
       "summary": "Create or improve a brand book: turn an approved logo into measured logo guidelines, or develop a complete visual identity from a business brief. Deliver a designed PDF, portable HTML and usable brand assets. Use for brand books, brand guidelines, visual identity and \u0444\u0438\u0440\u043c\u0435\u043d\u043d\u044b\u0439 \u0441\u0442",
       "tools": [
         "Higgsfield"
@@ -940,7 +940,7 @@
       "categoryLabel": "Brand & Systems",
       "plate": "pink",
       "accent": "#FFC2EC",
-      "media": "assets/diorama-brand.webp",
+      "media": "assets/skills/garment-sheet-prompts.webp",
       "summary": "Writes prompts for product sheets of clothing and accessories: one 16:9 image with two or three equal panels on pure white (front flat lay, back, macro of the label or print), designed from text with the brand's logo files as the only references \u2014 for Seedream 5.5 in Higgsfield o",
       "tools": [
         "Higgsfield"
@@ -973,7 +973,7 @@
       "categoryLabel": "Brand & Systems",
       "plate": "pink",
       "accent": "#FFC2EC",
-      "media": "assets/diorama-brand.webp",
+      "media": "assets/skills/logo-vector-redraw.webp",
       "summary": "Turns a raster logo, lettering or title \u2014 straight edges, chamfers, rounded corners, or a curved mark made of arcs, often AI-generated \u2014 into a clean vector built from scratch: digitises the outlines, measures them and redraws on one grid of construction lines (one stroke, one ga",
       "tools": [
         "Higgsfield",
@@ -1005,7 +1005,7 @@
       "categoryLabel": "Faceless & Shorts",
       "plate": "sky",
       "accent": "#BDE4FF",
-      "media": "assets/diorama-creator.webp",
+      "media": "assets/skills/higgsfield-code-video-pipeline-v2.webp",
       "summary": "Create original narrated Shorts with code-rendered 2D characters in a 3D world, 8-bit animation, or full 3D. Use Higgsfield for available voice and asset generation, then build, time, render, and check the film in a code-capable environment. Use for making or revising a Short, no",
       "tools": [
         "Higgsfield"
@@ -1036,7 +1036,7 @@
       "categoryLabel": "Faceless & Shorts",
       "plate": "sky",
       "accent": "#BDE4FF",
-      "media": "assets/diorama-creator.webp",
+      "media": "assets/skills/higgsfield-faceless-script.webp",
       "summary": "Research and write original What if science explainers and faceless video scripts, with a timed visual plan and a reusable library of 50 hooks, intros, body structures, recaps, and outros. Use for topic selection, narration, storyboarding, or a scoped rewrite; does not generate o",
       "tools": [
         "Higgsfield"
@@ -1067,7 +1067,7 @@
       "categoryLabel": "Faceless & Shorts",
       "plate": "sky",
       "accent": "#BDE4FF",
-      "media": "assets/diorama-creator.webp",
+      "media": "assets/skills/faceless-script-writer.webp",
       "summary": "Writes high-retention scripts for faceless YouTube videos in three niches: educational explainers, documentary storytelling, and true crime. Fires when the user asks for a faceless video script, a script for one of these niches, or a topic + script package for a faceless channel.",
       "tools": [
         "Higgsfield",
@@ -1099,7 +1099,7 @@
       "categoryLabel": "Faceless & Shorts",
       "plate": "sky",
       "accent": "#BDE4FF",
-      "media": "assets/diorama-creator.webp",
+      "media": "assets/skills/higgsfield-faceless-production.webp",
       "summary": "Create and revise faceless science videos through Higgsfield from a topic or approved script. Directs scenes, narration, music, sound effects, explanatory motion, captions, editing, selective fixes and Shorts. Use for actual video production or a production-ready brief; not scrip",
       "tools": [
         "Seedance 2.0",
@@ -1131,7 +1131,7 @@
       "categoryLabel": "Faceless & Shorts",
       "plate": "sky",
       "accent": "#BDE4FF",
-      "media": "assets/diorama-creator.webp",
+      "media": "assets/skills/faceless-video-prompts.webp",
       "summary": "Prompt-writing system for faceless YouTube videos on Seedance 2.5 (and similar video models): documentary, educational and explainer content. Turns a script beat or a 10-second block into a production-ready video prompt \u2014 dynamic multi-shot cuts, retention-first pacing, photoreal",
       "tools": [
         "Seedance 2.5",
@@ -1164,7 +1164,7 @@
       "categoryLabel": "Faceless & Shorts",
       "plate": "sky",
       "accent": "#BDE4FF",
-      "media": "assets/diorama-creator.webp",
+      "media": "assets/skills/higgsfield-seedance-prompts.webp",
       "summary": "Write cinematic Seedance 2.5 prompts from an idea, script, or reference, with a short English format-and-topic intake when needed. Execute explicitly requested video generation through Higgsfield Seedance 2.5 at 1080p. Use for scene prompts and their generation, not thumbnail ima",
       "tools": [
         "Seedance 2.5",
@@ -1196,7 +1196,7 @@
       "categoryLabel": "Faceless & Shorts",
       "plate": "sky",
       "accent": "#BDE4FF",
-      "media": "assets/diorama-creator.webp",
+      "media": "assets/skills/higgsfield-youtube-packaging.webp",
       "summary": "Create three distinct YouTube thumbnail-and-title options from an approved video or script, and generate the requested thumbnail images through Higgsfield. Also prepare descriptions and test plans. Use for video packaging and thumbnail revisions; not for writing the entire video ",
       "tools": [
         "Higgsfield"
@@ -1227,7 +1227,7 @@
       "categoryLabel": "Acting & Directing",
       "plate": "pink",
       "accent": "#FFC2EC",
-      "media": "assets/diorama-direct.webp",
+      "media": "assets/skills/higgsfield-acting-director.webp",
       "summary": "Write ACTING TASK blocks for AI video prompts (Seedance on Higgsfield) so characters read alive instead of glassy or over-acted. Use WHENEVER a prompt or scene needs acting direction: a reaction, a discovery, dialogue delivery, an emotional beat, a listener, \"make the eyes alive\"",
       "tools": [
         "Seedance 2.0",
@@ -1257,7 +1257,7 @@
       "categoryLabel": "Acting & Directing",
       "plate": "pink",
       "accent": "#FFC2EC",
-      "media": "assets/diorama-direct.webp",
+      "media": "assets/skills/dance-direction.webp",
       "summary": "Dance movement analyst and choreography prompt editor for AI video (Seedance and similar). Turns a dance reference clip or a written choreography brief into a physically coherent, timecoded video prompt: reference roles, phrase-by-phrase footwork (support foot, weight transfer, a",
       "tools": [
         "Seedance 2.5"
@@ -1288,7 +1288,7 @@
       "categoryLabel": "Acting & Directing",
       "plate": "pink",
       "accent": "#FFC2EC",
-      "media": "assets/diorama-direct.webp",
+      "media": "assets/skills/directing-workflow.webp",
       "summary": "Practical director and scene-prompt editor for short films and commercials. Turns a scene idea or brief plus reference files (character sheets, garments, logos, locations, props, blocking sketches) into an executable shot brief and a complete video generation prompt: a reference ",
       "tools": [
         "Seedance 2.5"
@@ -1316,7 +1316,7 @@
       "categoryLabel": "Acting & Directing",
       "plate": "pink",
       "accent": "#FFC2EC",
-      "media": "assets/diorama-direct.webp",
+      "media": "assets/skills/higgsfield-seedance-prompt.webp",
       "summary": "Seedance 2.0 prompt-writing system. Use whenever the user wants to write a Seedance prompt, build a cinematic shot or scene, turn an idea or script beat into a prompt, set up references/assets, or asks about Seedance prompting technique. Trigger on phrases like \"prompt for Seedan",
       "tools": [
         "Seedance 2.0",
@@ -1348,7 +1348,7 @@
       "categoryLabel": "Acting & Directing",
       "plate": "pink",
       "accent": "#FFC2EC",
-      "media": "assets/diorama-direct.webp",
+      "media": "assets/skills/short-drama-screenwriter.webp",
       "summary": "Write AI short dramas that look like real movies, from zero to ready-to-generate. With no idea, it picks the strongest of 100 built-in short-drama premises. Then it delivers the whole package used for the SOUL Angel episode - asset prompts for the characters and the location, a 1",
       "tools": [
         "Seedance 2.5",
@@ -1380,7 +1380,7 @@
       "categoryLabel": "Acting & Directing",
       "plate": "pink",
       "accent": "#FFC2EC",
-      "media": "assets/diorama-direct.webp",
+      "media": "assets/skills/higgsfield-acting-skill.webp",
       "summary": "Tigran's method for writing ACTING TASK blocks in AI video prompts (Seedance / Higgsfield) and for directing character performance in any scene work. Use WHENEVER a prompt or scene needs character acting direction \u2014 dialogue delivery, emotional beats, \"make the eyes alive,\" liste",
       "tools": [
         "Seedance 2.0",

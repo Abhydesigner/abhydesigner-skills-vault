@@ -413,7 +413,7 @@ function initChromeBehaviors() {
   const needsProgressFallback =
     progress && !CSS.supports('animation-timeline', 'scroll()') && !reducedMotion;
 
-  const sectionEls = ['world', 'vault', 'guides']
+  const sectionEls = ['world', 'shelf', 'vault', 'guides']
     .map((id) => ({ id, el: document.getElementById(id) }))
     .filter((x) => x.el);
 
@@ -528,6 +528,98 @@ function escapeHtml(str) {
     .replaceAll('>', '&gt;')
     .replaceAll('"', '&quot;')
     .replaceAll("'", '&#39;');
+}
+
+const FEATURED_SHELF_IDS = [
+  'higgsfield-blocking-skill',
+  'anamorphic-look',
+  'higgsfield-film-scene-plan',
+  'higgsfield-film-asset-prompts',
+  'higgsfield-film-take-check',
+  'higgsfield-prompt-writing',
+  'higgsfield-locations',
+  'higgsfield-timed-prompts',
+  'luxury-eyewear-commercial-asset-prompts',
+  'higgsfield-website-skill',
+  'higgsfield-faceless-script',
+  'higgsfield-acting-director',
+];
+
+function renderFolioShelf() {
+  const shelf = document.getElementById('folio-shelf');
+  const prevBtn = document.getElementById('shelf-prev');
+  const nextBtn = document.getElementById('shelf-next');
+  if (!shelf) return;
+
+  const featured = FEATURED_SHELF_IDS
+    .map((id) => SKILLS.find((s) => s.id === id))
+    .filter(Boolean);
+
+  shelf.innerHTML = featured
+    .map(
+      (s, i) => `
+      <li class="folio-item">
+        <button
+          type="button"
+          class="folio-card"
+          style="--folio-accent:${s.accent}"
+          data-open-skill="${escapeHtml(s.id)}"
+          aria-label="Inspect ${escapeHtml(s.title)}"
+        >
+          <img class="folio-cover" src="${s.media}" alt="${escapeHtml(s.title)} cover" loading="lazy" decoding="async" />
+          <div class="folio-scrim" aria-hidden="true"></div>
+          <div class="folio-top">
+            <span>${String(i + 1).padStart(2, '0')} / ${String(featured.length).padStart(2, '0')}</span>
+            <span>${escapeHtml(s.categoryLabel)}</span>
+          </div>
+          <div class="folio-bottom">
+            <h3 class="folio-title">${escapeHtml(s.title)}</h3>
+            <span class="folio-tool">${escapeHtml((s.tools && s.tools[0]) || 'Skill')}</span>
+          </div>
+        </button>
+      </li>
+    `
+    )
+    .join('');
+
+  prevBtn?.addEventListener('click', () => {
+    shelf.scrollBy({ left: -320, behavior: reducedMotion ? 'auto' : 'smooth' });
+  });
+  nextBtn?.addEventListener('click', () => {
+    shelf.scrollBy({ left: 320, behavior: reducedMotion ? 'auto' : 'smooth' });
+  });
+
+  // Progressive-enhancement fallback for browsers without view(inline) timeline
+  if (
+    !CSS.supports('(animation-timeline: view()) and (animation-range: entry)') &&
+    !reducedMotion
+  ) {
+    const items = [...shelf.querySelectorAll('.folio-item')];
+    const anims = new Map();
+    items.forEach((el) => {
+      const anim = el.animate(
+        {
+          transform: ['rotateY(22deg) scale(0.88)', 'rotateY(0deg) scale(1)', 'rotateY(-22deg) scale(0.88)'],
+          opacity: [0.62, 1, 0.62],
+        },
+        { duration: 1, fill: 'both' }
+      );
+      anim.pause();
+      anims.set(el, anim);
+    });
+    const updateShelf = () => {
+      const rect = shelf.getBoundingClientRect();
+      items.forEach((el) => {
+        const er = el.getBoundingClientRect();
+        const prog = clamp01((er.left + er.width / 2 - rect.left) / Math.max(1, rect.width));
+        const a = anims.get(el);
+        if (a) a.currentTime = prog;
+      });
+    };
+    shelf.addEventListener('scroll', updateShelf, { passive: true });
+    window.addEventListener('resize', updateShelf, { passive: true });
+    requestAnimationFrame(updateShelf);
+  }
 }
 
 function renderSkillsGrid() {
@@ -827,8 +919,14 @@ function initSkillDialog() {
     elFullMeta.textContent = `${skill.id}.md · ${skill.fileSizeKB} KB`;
     elFullContent.textContent = 'Loading full SKILL.md…';
 
+    const elBody = document.getElementById('dialog-body');
+    if (elBody) elBody.scrollTop = 0;
+
     lenisInstance?.stop();
     dialog.showModal();
+    requestAnimationFrame(() => {
+      if (elBody) elBody.scrollTop = 0;
+    });
 
     // Load full skill markdown lazily from bundled chunk (zero network 403s anywhere)
     if (fullMdCache.has(skill.id)) {
@@ -850,7 +948,7 @@ function initSkillDialog() {
     }
   }
 
-  document.getElementById('skills-grid')?.addEventListener('click', (e) => {
+  document.addEventListener('click', (e) => {
     const btn = e.target.closest('[data-open-skill]');
     if (btn) {
       openSkill(btn.dataset.openSkill);
@@ -870,6 +968,7 @@ function init() {
   lenisInstance = initLenis();
   buildScrollWorld();
   initChromeBehaviors();
+  renderFolioShelf();
   renderFilterChips();
   renderSkillsGrid();
   renderGuides();

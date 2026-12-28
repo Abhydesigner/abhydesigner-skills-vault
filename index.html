@@ -46,6 +46,7 @@
 
         <nav class="primary-nav" aria-label="Primary navigation">
           <a href="#world" class="nav-link" data-nav="world">3D World</a>
+          <a href="#shelf" class="nav-link" data-nav="shelf">3D Shelf</a>
           <a href="#vault" class="nav-link" data-nav="vault">Prompt Skills</a>
           <a href="#guides" class="nav-link" data-nav="guides">PDF Guides</a>
         </nav>
@@ -147,13 +148,38 @@
       </section>
 
       <!-- =================================================================
+           SECTION 2.5: INTERACTIVE 3D FOLIO ARCHIVE SHELF
+           Inspired by book-archive: horizontal 3D perspective shelf where
+           featured skill folios tilt, turn, lift forward, and open to read.
+           ================================================================= -->
+      <section class="shelf-section" id="shelf" aria-labelledby="shelf-heading">
+        <div class="container shelf-head">
+          <div>
+            <p class="eyebrow eyebrow-light">01 — Featured Archive</p>
+            <h2 id="shelf-heading" class="shelf-title">Pull a skill off the shelf.</h2>
+          </div>
+          <div class="shelf-controls">
+            <p class="shelf-hint">Scroll sideways, tilt, or click any folio to inspect &amp; copy.</p>
+            <div class="shelf-arrows">
+              <button type="button" class="shelf-arrow" id="shelf-prev" aria-label="Previous folio">←</button>
+              <button type="button" class="shelf-arrow" id="shelf-next" aria-label="Next folio">→</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="shelf-viewport" data-lenis-prevent>
+          <ul class="folio-shelf" id="folio-shelf" tabindex="0" aria-label="Featured 3D skill folios"></ul>
+        </div>
+      </section>
+
+      <!-- =================================================================
            SECTION 3: FULL PROMPT SKILLS VAULT (MotionSites-inspired Library)
            ================================================================= -->
       <section class="vault-section" id="vault" aria-labelledby="vault-heading">
         <div class="container">
           <header class="section-head">
             <div>
-              <p class="eyebrow">01 — The Library</p>
+              <p class="eyebrow">02 — The Library</p>
               <h2 id="vault-heading" class="section-title">Prompt Skills Vault</h2>
             </div>
             <p class="section-lead">
@@ -225,7 +251,7 @@
         <div class="container">
           <header class="section-head">
             <div>
-              <p class="eyebrow">02 — Reference Books</p>
+              <p class="eyebrow">03 — Reference Books</p>
               <h2 id="guides-heading" class="section-title">Playbooks &amp; PDF Guides</h2>
             </div>
             <p class="section-lead">
@@ -251,6 +277,7 @@
         </div>
         <div class="footer-links">
           <a href="#world">3D Scroll World</a>
+          <a href="#shelf">3D Shelf</a>
           <a href="#vault">Prompt Skills</a>
           <a href="#guides">PDF Guides</a>
           <a
@@ -264,19 +291,21 @@
       </div>
       <div class="container footer-base">
         <span>© 2026 Abhi Designer · Speed. Geometry. Contrast.</span>
-        <span>Built with Three.js · GSAP · Lenis · Higgsfield Master Kit</span>
+        <span>Built with Three.js · Lenis · Higgsfield Master Kit</span>
       </div>
     </footer>
 
     <!-- =================================================================
          NATIVE LIGHT-DISMISS DIALOG: Prompt Skill Inspector Drawer
-         Uses closedby="any" + JS fallback & @starting-style animation.
+         Uses closedby="any", overscroll containment, and data-lenis-prevent
+         so scrolling inside the modal always works smoothly.
          ================================================================= -->
     <dialog
       id="skill-dialog"
       class="skill-dialog"
       closedby="any"
       aria-labelledby="dialog-title"
+      data-lenis-prevent
     >
       <div class="dialog-shell">
         <header class="dialog-header" id="dialog-header">
@@ -297,12 +326,12 @@
           </button>
         </header>
 
-        <div class="dialog-media-strip" id="dialog-media-strip">
-          <img id="dialog-image" src="assets/diorama-cinema.webp" alt="" />
-          <div class="dialog-stats-row" id="dialog-stats-row"></div>
-        </div>
+        <div class="dialog-body" id="dialog-body" data-lenis-prevent>
+          <div class="dialog-media-strip" id="dialog-media-strip">
+            <img id="dialog-image" src="assets/skills/anamorphic-look.webp" alt="" />
+            <div class="dialog-stats-row" id="dialog-stats-row"></div>
+          </div>
 
-        <div class="dialog-body">
           <p class="dialog-summary" id="dialog-summary"></p>
 
           <div class="dialog-tools-row" id="dialog-tools-row"></div>
